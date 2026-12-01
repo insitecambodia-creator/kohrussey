@@ -2,7 +2,6 @@
 // It follows the markup on the old kohrusseyresort.com, with the email corrected to the one the site uses.
 // Leave out anything the pages do not show.
 import { getImage } from "astro:assets";
-import logo from "../assets/images/koh-russey-resort-logo.png";
 import { images } from "./images";
 import { site } from "./site";
 
@@ -14,7 +13,6 @@ const amenities = ["Private Pool", "Private Beach", "Spa", "Restaurant", "Free W
 /** `description` is the page's own (so the French page says it in French); `lang` is its language code. */
 export async function homeSchema(siteUrl: URL | undefined, description: string, lang: string): Promise<Record<string, unknown>[]> {
   const origin = (siteUrl ?? new URL("https://www.kohrusseyresort.com")).origin + "/";
-  const logoFile = await getImage({ src: logo });
   const photo = await getImage({ src: images.poolMorning.src, width: 1200, height: 630, fit: "cover", format: "jpeg" });
 
   return [
@@ -26,7 +24,8 @@ export async function homeSchema(siteUrl: URL | undefined, description: string, 
       url: origin,
       description,
       image: [new URL(photo.src, origin).href],
-      logo: new URL(logoFile.src, origin).href,
+      // 512 x 512, the wordmark on white (public/logo.png): search engines want a square of at least 112 px.
+      logo: new URL("/logo.png", origin).href,
       telephone: site.contact.phone.replace(/\s/g, ""),
       email: site.contact.email,
       priceRange: "$$$",

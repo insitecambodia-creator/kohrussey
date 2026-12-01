@@ -87,7 +87,6 @@ Typos in the original text were corrected (and nothing else was reworded). Every
 
 Still to add:
 
-- The logo and favicon
 - Photos for the meeting room (Corporate retreat), the two pre-wedding couples (Weddings), the staff photo (About us) and the helicopter
   (Getting here); the pages use stand-in photos until these are added
 - Chinese and French versions (the current site has both)
@@ -242,7 +241,7 @@ In Tag Manager: one Custom Event trigger for `generate_lead`, and one for the re
 The visual direction follows `SKILL.md` (the frontend-design guidance in the repo root).
 
 - Palette, from the logo's navy and gold: ink `#132136` (text, footer, dark buttons), accent `#D3984C` (booking buttons on dark areas; always with dark text, since white on it fails contrast, and never as text on a light background), copper `#8C5E22` (a golden brown: links, icons, small labels and button hovers on light backgrounds, and bands with cream text) and salt `#F6F3EE` (the warm off-white page background). There is no blue. Focus rings are copper on light areas and cream on dark ones. Tokens live in `src/styles/global.css`; the browser's theme colour is in `src/layouts/BaseLayout.astro`.
-- Logo: the real logo picture (`src/assets/images/koh-russey-resort-logo.png`, 282 x 88 px) in the header, and its white version (the same file turned white by CSS) in the footer, through `src/components/Logo.astro`. It is a small picture, sharp up to about 140 px wide; to use a vector logo, put the SVG in `src/assets/images/` and change the import in `Logo.astro` (the structured data in `src/lib/structured-data.ts` also uses the logo).
+- Logo: the vector logo (`src/assets/images/logo-KRR-clean.svg`, from the brand files; the PDF versions are kept beside it) in the header, and its white version (the same file turned white by CSS) in the footer, through `src/components/Logo.astro`. The tab icon is the gold bars on navy: `public/favicon.svg`, `favicon.ico` and `apple-touch-icon.png`, drawn from `logo-KRR-icon.svg` with heavier bars so they stay legible at 16 px. `public/logo.png` (512 x 512, the wordmark on white) is the logo in the structured data (`src/lib/structured-data.ts`).
 - Type: Wulkan Display (corporate font) for headings and pull quotes, Hanken Grotesk for body text.
   - Originals are in `brand/fonts/Wulkan Display/`. The site uses Light, Regular and Medium, subset to Latin
     (with French accents) and converted to woff2 in `src/assets/fonts/`. Astro's font setup in

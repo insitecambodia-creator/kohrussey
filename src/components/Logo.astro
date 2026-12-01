@@ -1,8 +1,7 @@
 ---
-// The Koh Russey Resort logo (navy words, gold bars). `light` turns it white, for the dark footer. It is a picture of 280 x 84
-// pixels, sharp up to about 140 pixels wide on a high-resolution screen; swap in a vector (SVG) file when there is one.
-import { Image } from "astro:assets";
-import logo from "../assets/images/koh-russey-resort-logo.png";
+// The Koh Russey Resort logo (navy words, gold bars), a vector picture, so it is sharp at any size.
+// `light` turns it white, for the dark footer.
+import logo from "../assets/images/logo-KRR-clean.svg";
 import { site } from "../lib/site";
 
 interface Props {
@@ -15,12 +14,11 @@ interface Props {
 const { light = false, class: className = "" } = Astro.props;
 ---
 
-<Image
-  src={logo}
+<img
+  src={logo.src}
   alt={site.name}
-  width={141}
-  densities={[1, 2]}
-  format="png"
-  loading="eager"
+  width={logo.width}
+  height={logo.height}
+  decoding="async"
   class:list={[className || "h-9 w-auto sm:h-10", light && "brightness-0 invert"]}
 />

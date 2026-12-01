@@ -119,8 +119,10 @@ const robots = !site.allowIndexing ? "noindex, nofollow" : noindex ? "noindex, f
       )
     }
 
-    {/* No favicon yet: an empty one stops the browser asking for /favicon.ico and logging a 404. */}
-    <link rel="icon" href="data:," />
+    {/* The favicon: the gold bars on navy (public/favicon.svg, favicon.ico, apple-touch-icon.png). */}
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
     {/* Preload only Regular and Medium: Light is for headings on inner pages. Preloading more slowed the first paint. */}
     <Font cssVariable="--font-wulkan" preload={[{ weight: 400, style: "normal" }, { weight: 500, style: "normal" }]} />
