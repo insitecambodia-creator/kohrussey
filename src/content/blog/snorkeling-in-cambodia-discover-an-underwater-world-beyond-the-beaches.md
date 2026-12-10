@@ -3,6 +3,7 @@ title: "Snorkeling in Cambodia: Discover an Underwater World Beyond the Beaches"
 seoTitle: "Snorkeling in Cambodia: Discover an Underwater World Beyond the Beaches - Koh Russey Resort"
 description: "Cambodia is often celebrated for its ancient temples, vibrant culture, and idyllic islands. But beneath the calm waters of the Gulf of Thailand lies another treasure waiting to be explored."
 date: 2026-07-24
+updated: 2026-12-10
 tags: ["Activities", "Snorkeling"]
 draft: false
 ---
@@ -63,6 +64,12 @@ One of the joys of snorkeling in Cambodia is never quite knowing what you may en
 - Moray eels
 - Stingrays
 - Seahorses and pipefish in suitable habitats
+
+![Illustration of a copperband butterflyfish: a silvery-white fish with orange bands, a long pointed snout and a dark spot near the back](../../assets/blog/copperband-butterflyfish.webp "Copperband butterflyfish")
+![Illustration of a yellowtail blue damselfish: a bright blue fish with a yellow tail](../../assets/blog/yellowtail-blue-damselfish.webp "Yellowtail blue damselfish")
+![Illustration of a foxface rabbitfish: a yellow fish with a black and white face](../../assets/blog/foxface-rabbitfish.webp "Foxface rabbitfish")
+![Illustration of a wrasse: a slender violet fish with orange stripes, a pink spotted head and a yellow-green tail](../../assets/blog/striped-wrasse.webp "Wrasse")
+![Illustration of a coral grouper: an orange-red fish covered in small electric-blue spots](../../assets/blog/blue-spotted-coral-grouper.webp "Blue-spotted coral grouper")
 
 If you are particularly fortunate, you may also see a sea turtle or a dolphin from the boat. Cambodia’s waters are home to several protected marine species, but these encounters are never guaranteed and should always be enjoyed from a respectful distance.
 

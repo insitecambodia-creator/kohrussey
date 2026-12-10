@@ -128,6 +128,19 @@ straight to GitHub, so a saved post goes live when Cloudflare has built the site
 The editor saves to the repository's default branch (currently `claude/exciting-thompson-5huum3`, which Cloudflare builds). If that
 branch is renamed (for example to `main`), nothing needs changing here, but Cloudflare's production branch must match.
 
+### Pictures in a row
+
+Two or more pictures in a row in a post become a gallery: two columns, the last odd one centred, with a caption under each.
+Put one picture per line (or per paragraph) and give each a title, which is its caption. The files go in `src/assets/blog/`.
+
+```
+![Illustration of a coral grouper: an orange-red fish covered in small blue spots](../../assets/blog/blue-spotted-coral-grouper.webp "Blue-spotted coral grouper")
+![Illustration of a wrasse: a slender violet fish with orange stripes](../../assets/blog/striped-wrasse.webp "Wrasse")
+```
+
+A single picture stays a normal full-width picture (the title does not show). The plugin is `picture-gallery.mjs`, the styles are
+under `.post-body .gallery` in `src/styles/global.css`. The snorkeling post uses it for its first five fish.
+
 ## Images
 
 Photos live in `src/assets/images/` and are registered, with alt text, in `src/lib/images.ts`.

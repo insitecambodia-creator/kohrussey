@@ -324,6 +324,39 @@ p {
   width: 100%;
   height: auto;
 }
+/* Pictures in a row (see picture-gallery.mjs): two columns, the last odd one centred, a caption under each. */
+.post-body .gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem 1rem;
+}
+.post-body .gallery figure {
+  margin: 0;
+}
+.post-body .gallery figure:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  width: calc(50% - 0.5rem);
+  justify-self: center;
+}
+.post-body .gallery img {
+  border: 1px solid color-mix(in oklab, var(--ink) 12%, transparent);
+}
+.post-body .gallery figcaption {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.4;
+  color: color-mix(in oklab, var(--ink) 75%, transparent);
+}
+@media (max-width: 22rem) {
+  .post-body .gallery {
+    grid-template-columns: 1fr;
+  }
+  .post-body .gallery figure:last-child:nth-child(odd) {
+    width: auto;
+  }
+}
 .post-body hr {
   border: 0;
   border-top: 1px solid color-mix(in oklab, var(--ink) 15%, transparent);
