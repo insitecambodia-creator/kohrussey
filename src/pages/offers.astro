@@ -1,8 +1,10 @@
 ---
 import BookButton from "../components/BookButton.astro";
 import PageHeading from "../components/PageHeading.astro";
+import Photo from "../components/Photo.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { allInclusive, promotionsPage as page } from "../lib/content";
+import { photos } from "../lib/stay-photos";
 import { site, whatsappLink } from "../lib/site";
 import { button, prose } from "../lib/ui";
 ---
@@ -23,13 +25,18 @@ import { button, prose } from "../lib/ui";
 
     {/* The current site shows the all-inclusive package on its homepage (this saved page does not mention it); kept here so the homepage link has somewhere to go. */}
     <section class="grid gap-8 border-t border-ink/15 py-14 md:grid-cols-12">
-      <h2 data-reveal="slide" class="text-3xl md:col-span-5">{allInclusive.title}</h2>
-      <div class="md:col-span-7">
+      <h2 data-reveal="slide" class="text-3xl md:col-span-5 md:row-start-1">{allInclusive.title}</h2>
+      <div class="md:col-span-7 md:row-span-2 md:row-start-1">
         <p data-reveal="rise" data-delay="1" class:list={["text-ink/85", prose]}>{allInclusive.body}</p>
         <div data-reveal="rise" data-delay="2" class="mt-8">
           <BookButton>Book the all-inclusive package</BookButton>
         </div>
       </div>
+      <Photo
+        image={photos.islandDuskVillas}
+        sizes="(min-width: 1152px) 440px, (min-width: 768px) 40vw, 100vw"
+        class="aspect-[4/5] md:col-span-5 md:row-start-2"
+      />
     </section>
   </div>
 </BaseLayout>

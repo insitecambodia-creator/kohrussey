@@ -3,6 +3,8 @@ title: "Why Cambodia’s “Green Season” Might Be the Best Time to Travel"
 seoTitle: "Why Cambodia’s “Green Season” Might Be the Best Time to Travel - Koh Russey Resort"
 description: "For years, travelers have been told to avoid Cambodia during the rainy months. But today, the narrative is changing."
 date: 2026-05-06
+cover: ../../assets/blog/twilight-bay.webp
+coverAlt: "The bay at twilight under a pink sky, with two small islands and the lights of the mainland on the horizon"
 draft: false
 ---
 

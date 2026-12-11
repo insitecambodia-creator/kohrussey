@@ -4,6 +4,8 @@ seoTitle: "Cambodia’s Islands: Beyond Koh Rong & Koh Rong Samloem - Koh Russey
 description: "If Koh Rong is the life of the party, Samloem is what happens when you slip out early and find a quiet corner."
 date: 2026-04-07
 tags: ["Beach"]
+cover: ../../assets/blog/headland-at-dusk.webp
+coverAlt: "Aerial view at dusk of the resort’s main buildings on the headland, with fishing boats on the bay and the lights of the mainland beyond"
 draft: false
 ---
 

@@ -1,10 +1,11 @@
 ---
 import PageHeading from "../components/PageHeading.astro";
+import Photo from "../components/Photo.astro";
 import RoomSection from "../components/RoomSection.astro";
 import StayOverview from "../components/StayOverview.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { accommodations, accommodationsClosing, accommodationsIntro } from "../lib/accommodations";
-import { villaPhotos } from "../lib/stay-photos";
+import { photos, villaPhotos } from "../lib/stay-photos";
 import { prose } from "../lib/ui";
 ---
 
@@ -23,9 +24,14 @@ import { prose } from "../lib/ui";
     }
 
     <section class="grid gap-6 py-16 md:grid-cols-12 md:gap-10">
-      <div data-reveal="rise" class:list={["space-y-4 text-ink/85 md:col-span-8 md:col-start-5", prose]}>
+      <div data-reveal="rise" class:list={["space-y-4 text-ink/85 md:col-span-8 md:col-start-5 md:row-start-1 md:self-center", prose]}>
         {accommodationsClosing.map((p) => <p>{p}</p>)}
       </div>
+      <Photo
+        image={photos.islandDuskBeach}
+        sizes="(min-width: 1152px) 360px, (min-width: 768px) 33vw, 100vw"
+        class="aspect-[4/5] md:col-span-4 md:col-start-1 md:row-start-1"
+      />
     </section>
   </div>
 </BaseLayout>
