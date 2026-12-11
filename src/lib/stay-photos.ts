@@ -43,6 +43,10 @@ import aerialDusk from "@/assets/images/resort/aerial-dusk.webp";
 import pavilionsAmongTrees from "@/assets/images/resort/pavilions-among-trees.webp";
 import gardenPath from "@/assets/images/resort/garden-path.webp";
 import kohRusseyIsland from "@/assets/images/resort/koh-russey-island.webp";
+import islandDuskBeach from "@/assets/images/resort/kohrussey-island-dusk.webp";
+import islandDuskHeadland from "@/assets/images/resort/kohrussey-island-dusk2.webp";
+import islandDuskVillas from "@/assets/images/resort/kohrussey-island-dusk3.webp";
+import islandDuskBay from "@/assets/images/resort/kohrussey-island-dusk4.webp";
 
 /** `focus` is an optional Tailwind object-position class that sets which part shows when the photo is cropped. */
 export type Photo = { src: ImageMetadata; alt: string; focus?: string };
@@ -98,6 +102,10 @@ export const photos = {
   pavilionsAmongTrees: { src: pavilionsAmongTrees, alt: "The pavilions among the trees, with plants climbing the timber screens" },
   kohRusseyIsland: { src: kohRusseyIsland, alt: "Aerial view of the resort: the long pool and gardens beside a sandy beach, with the forested headland and the turquoise sea beyond" },
   gardenPath: { src: gardenPath, alt: "A resort path between palms and tropical planting, with a dark timber building beyond" },
+  islandDuskBeach: { src: islandDuskBeach, alt: "Aerial view at dusk of the beach and the villas among the trees, with the last light on the water" },
+  islandDuskHeadland: { src: islandDuskHeadland, alt: "Aerial view at dusk of the resort's main buildings on the headland, with fishing boats on the bay and the lights of the mainland beyond" },
+  islandDuskVillas: { src: islandDuskVillas, alt: "Aerial view at dusk of the villas and their lit pools among the forest, beside the sandy beach" },
+  islandDuskBay: { src: islandDuskBay, alt: "The bay at twilight under a pink sky, with two small islands and the lights of the mainland on the horizon" },
 } as const satisfies Record<string, Photo>;
 
 /**
