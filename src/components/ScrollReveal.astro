@@ -4,6 +4,9 @@
 // Content is fully visible until this runs. On each page it first marks whatever is already on
 // screen as revealed (so nothing flashes), then switches the hidden state on for the rest and
 // reveals each element the first time it scrolls into view.
+//
+// It does nothing in a very tall window (a crawler that lays the whole page out at once, a long screenshot) or
+// without scripts, so the text is always visible to search engines and other bots.
 ---
 
 <script>
@@ -34,7 +37,8 @@
     pending.forEach((el) => observer.observe(el));
   };
 
-  if (window.matchMedia("(prefers-reduced-motion: no-preference)").matches && "IntersectionObserver" in window) {
+  const tallWindow = window.innerHeight > 2200;
+  if (!tallWindow && window.matchMedia("(prefers-reduced-motion: no-preference)").matches && "IntersectionObserver" in window) {
     // After the first paint, so reading the layout is free and the page is never held up. Everything on screen
     // is marked as revealed in the same step that hides the rest, so nothing flashes.
     requestAnimationFrame(() => setTimeout(setup));
