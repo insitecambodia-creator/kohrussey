@@ -4,7 +4,7 @@ seoTitle: "Phnom Penh Airport to Koh Russey Resort: the Fastest Way to Get Here"
 description: "The fastest way to reach Koh Russey Resort from Phnom Penh’s Techo International Airport: a private car to Ream Lounge, then a speedboat to the island."
 date: 2026-12-19
 tags: ["Getting here"]
-draft: true
+draft: false
 ---
 
 Landing in Phnom Penh and heading straight for the sea? **Koh Russey Resort** sits on a private island off Cambodia’s south coast, roughly 200 kilometres from the capital. The journey is simpler than it sounds: a drive of around four to four and a half hours, then a short speedboat ride to the island.
