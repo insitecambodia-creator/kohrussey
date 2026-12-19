@@ -60,6 +60,14 @@ export const faqGroups: FaqGroup[] = [
           "We are about 30 minutes drive from the [Sihanoukville International Airport](https://kos.cambodia-airports.aero/). The airport code is KOS (as in “Kompong Saom” the alternate and former name for Sihanoukville)",
         ],
       },
+      {
+        question: "How do I get to Koh Russey Resort from Phnom Penh airport?",
+        answer: [
+          "International flights to Phnom Penh land at Techo International Airport (KTI), south of the city. From there, allow about 4 to 4½ hours by road to our Ream Lounge, mostly on the Phnom Penh–Sihanoukville Expressway. The resort does not arrange road transport, so please book a private car or minivan yourself.",
+          "From Ream Lounge, our shared speedboat leaves at 13:30 and 14:30. Guests with a booking can ask for a transfer at their preferred time, outside the regular schedule, for an additional $80 per person, per way. Ream Lounge can keep your luggage until the next boat only.",
+          "[Read our full guide to getting here from Phnom Penh](/blog/how-to-get-from-phnom-penh-airport-to-koh-russey-resort/).",
+        ],
+      },
     ],
   },
   {

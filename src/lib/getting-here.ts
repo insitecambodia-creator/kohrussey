@@ -2,7 +2,7 @@
 // Typos were corrected; see docs/content-fixes.md.
 // Left out on purpose: the "From Sihanoukville / From Sihanoukville Airport / From KOS Airport / From Phnom Penh Airport"
 // accordion (it is hidden on every screen size on the old page, and two of its four items are empty), and the embedded
-// Google map (the "The map" button opens the same place).
+// Google map (the "The map" button opens the same place). "From Phnom Penh Airport" is a new section (`phnomPenh`).
 
 export const gettingHerePage = {
   metaTitle: "How to get to Koh Russey Island",
@@ -21,7 +21,7 @@ export const gettingHerePage = {
     title: "Schedules",
     lead: "Speedboat departs from Ream Lounge at:",
     times: ["13h30", "14h30"],
-    note: "For flexibility, we offer transfers at your preferred time for an additional $80 per way.",
+    note: "For flexibility, guests with a booking can ask for a transfer at their preferred time, outside the regular schedule, for an additional $80 per person, per way.",
     /** The words in bold are `strong`. */
     notice: {
       before: "It is important to note that there are ",
@@ -29,6 +29,16 @@ export const gettingHerePage = {
       after:
         " nor public shuttles to the island of Koh Russey. This island is private and scheduled shared round-trip speedboat transfers are directly operated by the resort.",
     },
+  },
+  phnomPenh: {
+    title: "From Phnom Penh Airport",
+    lead: "International flights to Phnom Penh land at Techo International Airport (KTI), south of the city.",
+    body: [
+      "From the airport, allow about 4 to 4½ hours by road to Ream Lounge, mostly on the Phnom Penh–Sihanoukville Expressway. The resort does not arrange road transport, so please book a private car or minivan yourself.",
+      "If you reach Ream before the first boat, you can wait in the lounge, which can keep your luggage until the next boat only, or ask for a transfer at your preferred time.",
+    ],
+    linkLabel: "Read our full guide",
+    href: "/blog/how-to-get-from-phnom-penh-airport-to-koh-russey-resort/",
   },
   helicopter: {
     title: "Arrive in Style: Helicopter Transfers to Koh Russey Island",

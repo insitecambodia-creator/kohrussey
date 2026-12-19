@@ -4,6 +4,8 @@ seoTitle: "Phnom Penh Airport to Koh Russey Resort: the Fastest Way to Get Here"
 description: "The fastest way to reach Koh Russey Resort from Phnom Penh’s Techo International Airport: a private car to Ream Lounge, then a speedboat to the island."
 date: 2026-12-19
 tags: ["Getting here"]
+cover: ../../assets/blog/techo-international-airport.webp
+coverAlt: "The terminal of Techo International Airport: a sweeping golden roof of curved lotus-petal canopies above tall arched glass walls, with a planted terrace and the drop-off road beneath"
 draft: false
 ---
 

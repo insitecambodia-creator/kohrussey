@@ -8,7 +8,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import { gettingHerePage as page } from "../lib/getting-here";
 import { images } from "../lib/images";
 import { photos } from "../lib/stay-photos";
-import { button, prose } from "../lib/ui";
+import { button, link, prose } from "../lib/ui";
 ---
 
 <BaseLayout title={page.metaTitle} description={page.description}>
@@ -58,6 +58,26 @@ import { button, prose } from "../lib/ui";
           {page.schedules.notice.before}<strong class="font-medium">{page.schedules.notice.strong}</strong>{page.schedules.notice.after}
         </p>
       </div>
+    </section>
+
+    <section class="grid items-center gap-10 border-t border-ink/15 py-16 md:grid-cols-12 md:gap-12 md:py-24">
+      <div class="md:col-span-7">
+        <h2 data-reveal="rise" class="text-3xl md:text-4xl">{page.phnomPenh.title}</h2>
+        <p data-reveal="rise" data-delay="1" class="mt-5 font-display text-2xl leading-snug">{page.phnomPenh.lead}</p>
+        {
+          page.phnomPenh.body.map((p) => (
+            <p data-reveal="rise" data-delay="2" class:list={["mt-4 text-ink/85", prose]}>{p}</p>
+          ))
+        }
+        <p data-reveal="rise" data-delay="2" class="mt-6">
+          <a href={page.phnomPenh.href} class={link}>{page.phnomPenh.linkLabel}</a>
+        </p>
+      </div>
+      <Photo
+        image={images.techoAirport}
+        sizes="(min-width: 1152px) 480px, (min-width: 768px) 40vw, 100vw"
+        class="aspect-[3/2] md:col-span-5"
+      />
     </section>
 
     <section class="grid items-center gap-10 border-t border-ink/15 py-16 md:grid-cols-12 md:gap-12 md:py-24">

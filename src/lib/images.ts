@@ -16,6 +16,7 @@ import wellnessGym from "@/assets/images/activity-wellness.webp";
 import cookingClass from "@/assets/images/activity-cooking-class.webp";
 import pepperTour from "@/assets/images/activity-pepper-tour.webp";
 import beachAerialSunset from "@/assets/images/beach-aerial-sunset.jpg";
+import techoAirport from "@/assets/blog/techo-international-airport.webp";
 import { photos } from "./stay-photos";
 
 export const images = {
@@ -86,6 +87,10 @@ export const images = {
   beachAerialSunset: {
     src: beachAerialSunset,
     alt: "Aerial view at sunset of the long sandy beach, the headland and the villas among the trees",
+  },
+  techoAirport: {
+    src: techoAirport,
+    alt: "The terminal of Techo International Airport: a sweeping golden roof of curved lotus-petal canopies above tall arched glass walls, with a planted terrace and the drop-off road beneath",
   },
   mapResort: {
     src: mapResort,
