@@ -3,7 +3,7 @@ title: "Snorkeling in Cambodia: Discover an Underwater World Beyond the Beaches"
 seoTitle: "Snorkeling in Cambodia: Discover an Underwater World Beyond the Beaches - Koh Russey Resort"
 description: "Cambodia is often celebrated for its ancient temples, vibrant culture, and idyllic islands. But beneath the calm waters of the Gulf of Thailand lies another treasure waiting to be explored."
 date: 2026-07-24
-updated: 2026-12-10
+updated: 2026-12-19
 tags: ["Activities", "Snorkeling"]
 draft: false
 ---
@@ -22,11 +22,15 @@ This diversity creates habitats for an impressive variety of marine life. One mo
 
 ### Koh Rong
 
+![Outline of Koh Rong island](../../assets/blog/koh-rong-outline.svg)
+
 Cambodia’s most famous island is also one of its most popular snorkeling destinations. Around the quieter beaches and rocky headlands, visitors can discover shallow reefs populated by butterflyfish, damselfish, wrasses, rabbitfish, groupers, and snappers.
 
 Many **Koh Rong resorts** organise half-day snorkeling excursions to nearby reefs that are difficult to reach from the shore. Conditions vary around the island, so joining a local guide is often the best way to find the clearest and calmest locations.
 
 ### Koh Rong Samloem
+
+![Outline of Koh Rong Samloem island](../../assets/blog/koh-rong-samloem-outline.svg)
 
 Often considered Koh Rong’s quieter sister island, Koh Rong Samloem offers sheltered bays and attractive snorkeling conditions during the dry season. Visibility is commonly around 10 metres and can reach 20 metres or more on particularly clear days.
 

@@ -324,6 +324,24 @@ p {
   width: 100%;
   height: auto;
 }
+/* Island outlines: a picture whose file name ends "-outline.svg" is a small drawing that sits beside the text of its section. */
+.post-body p:has(> img[src*="-outline"]) {
+  float: right;
+  width: min(40%, 14rem);
+  margin: 0.25rem 0 1rem 1.75rem;
+}
+.post-body h2,
+.post-body h3 {
+  clear: both;
+}
+@media (max-width: 34rem) {
+  .post-body p:has(> img[src*="-outline"]) {
+    float: none;
+    width: min(70%, 12rem);
+    margin: 1.5rem auto;
+  }
+}
+
 /* Pictures in a row (see picture-gallery.mjs): two columns, the last odd one centred, a caption under each. */
 .post-body .gallery {
   display: grid;

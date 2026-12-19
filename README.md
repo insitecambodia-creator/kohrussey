@@ -138,7 +138,7 @@ Put one picture per line (or per paragraph) and give each a title, which is its 
 ![Illustration of a wrasse: a slender violet fish with orange stripes](../../assets/blog/striped-wrasse.webp "Wrasse")
 ```
 
-A single picture stays a normal full-width picture (the title does not show). The plugin is `picture-gallery.mjs`, the styles are
+A single picture stays a normal full-width picture (the title does not show). A picture whose file name ends in `-outline.svg` (the island outlines in the snorkeling post) is shown small and floats beside the text of its section, with the text wrapping around it. The plugin is `picture-gallery.mjs`, the styles are
 under `.post-body .gallery` in `src/styles/global.css`. The snorkeling post uses it for its first five fish.
 
 ## Images
