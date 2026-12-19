@@ -7,7 +7,7 @@ tags: ["Getting here"]
 draft: true
 ---
 
-Landing in Phnom Penh and heading straight for the sea? **Koh Russey Resort** sits on a private island off Cambodia’s south coast, roughly 200 kilometres from the capital. The journey is simpler than it sounds: a drive of around three and a half hours, then a short speedboat ride to the island.
+Landing in Phnom Penh and heading straight for the sea? **Koh Russey Resort** sits on a private island off Cambodia’s south coast, roughly 200 kilometres from the capital. The journey is simpler than it sounds: a drive of around four to four and a half hours, then a short speedboat ride to the island.
 
 **The fastest way** is a private car or minivan from the airport straight to **Ream Lounge**, our pier on the mainland, followed by a speedboat transfer at the time that suits you.
 
@@ -17,9 +17,9 @@ Since 9 September 2025, international flights to Phnom Penh land at **Techo Inte
 
 ## Step 1: From the Airport to Ream Lounge by Road
 
-Plan on roughly **3½ to 4 hours** by car. For most of the way you follow the **Phnom Penh–Sihanoukville Expressway**, a toll road that opened in 2022 and replaced a trip of five to six hours on the old National Road 4. Your exact time depends on traffic around Phnom Penh, when you leave the airport, and any stops along the way.
+Plan on roughly **4 to 4½ hours** by car. For most of the way you follow the **Phnom Penh–Sihanoukville Expressway**, a toll road that opened in 2022 and replaced a trip of five to six hours on the old National Road 4. Your exact time depends on traffic around Phnom Penh, when you leave the airport, and any stops along the way.
 
-For an early-morning arrival, we suggest:
+**Koh Russey Resort does not arrange road transport**, so please organise your own car or minivan to Ream Lounge before you travel. For an early-morning arrival, we suggest:
 
 - **Book a private car or minivan in advance**, rather than looking for one at the arrivals hall. On a long drive it is the most comfortable option, and the quickest.
 - **Give the driver the destination: Ream Lounge**, Koh Russey Resort’s pier in Ream, near Sihanoukville. [Here is the map](https://maps.app.goo.gl/wNosMV39eBvTNDfy7).
@@ -34,8 +34,8 @@ There are **no public ferries or shuttles** to Koh Russey. The island is private
 
 If your car reaches Ream earlier, which is likely after a morning flight, you have two choices:
 
-- **Wait at the lounge.** The air-conditioned lounge has comfortable seating and restrooms, and our receptionist will greet you with refreshments and hot or cold towels while our crew handles your luggage.
-- **Ask for a transfer at your preferred time**, for an additional $80 per way. This is the quickest way to reach the island.
+- **Wait at the lounge.** The air-conditioned lounge has comfortable seating and restrooms, and our receptionist will greet you with refreshments and hot or cold towels while our crew handles your luggage. Please note that Ream Lounge is on the mainland and can keep your luggage only until the next boat leaves.
+- **Ask for a transfer at your preferred time.** For guests with a booking at Koh Russey Resort, a speedboat outside the regular schedule costs an additional $80 per person, per way. This is the quickest way to reach the island.
 
 If you arrive before check-in time, ask us about early check-in. It depends on availability.
 
@@ -45,16 +45,12 @@ As an example only, since every journey is different:
 
 1. Land at Techo International Airport at 07:00.
 2. Clear passport control and collect your bags, then set off by car at around 08:00.
-3. Reach Ream Lounge between about 11:30 and 12:00.
-4. Take a transfer at your preferred time, or the 13:30 shared speedboat, and arrive on the island.
+3. Reach Ream Lounge between about 12:00 and 12:30.
+4. Take a speedboat at your preferred time, or the 13:30 shared speedboat, and arrive on the island.
 
-## The Quickest Arrival of All: By Helicopter
+## Plan Your Arrival With Us
 
-Prefer to skip the road and the boat? Guests can arrive by **private helicopter** from Phnom Penh and land directly on the island. Helicopter transfers are operated by [Helistar](https://helistarcambodia.com/). Ask them for current flight times and prices.
-
-## Let Us Help Plan Your Journey
-
-Tell us your **flight number and arrival time** when you book, and we will help you plan the smoothest connection from the airport to the island. You can reach our team at [reservations@kohrusseyresort.com](mailto:reservations@kohrusseyresort.com) or on WhatsApp, and you will find the boat times and more details on our [How to get here](/getting-here/) page.
+Once you have booked, tell us your **flight number and arrival time** and we will help you choose the best boat time from Ream Lounge. You can reach our team at [reservations@kohrusseyresort.com](mailto:reservations@kohrusseyresort.com) or on WhatsApp, and you will find the boat times and more details on our [How to get here](/getting-here/) page.
 
 We look forward to welcoming you to Bamboo Island.
 
