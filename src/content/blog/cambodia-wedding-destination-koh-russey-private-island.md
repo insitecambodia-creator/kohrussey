@@ -3,6 +3,8 @@ title: "Why Koh Russey Is Cambodia’s Ultimate Wedding Destination"
 seoTitle: "Cambodia Wedding Destination: Koh Russey Private Island - Koh Russey Resort"
 description: "Imagine standing hand-in-hand with your partner, barefoot in the sand, as the sun sets over a sparkling turquoise sea."
 date: 2025-10-28
+cover: ../../assets/blog/sunset-hammock.webp
+coverAlt: "A hammock tied to a tree on the beach at sunset, with the sun setting over the bay"
 draft: false
 ---
 

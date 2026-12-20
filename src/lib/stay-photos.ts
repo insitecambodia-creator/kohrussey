@@ -47,6 +47,8 @@ import islandDuskBeach from "@/assets/images/resort/kohrussey-island-dusk.webp";
 import islandDuskHeadland from "@/assets/images/resort/kohrussey-island-dusk2.webp";
 import islandDuskVillas from "@/assets/images/resort/kohrussey-island-dusk3.webp";
 import islandDuskBay from "@/assets/images/resort/kohrussey-island-dusk4.webp";
+import sunsetSwing from "@/assets/images/resort/sunset-swing.webp";
+import sunsetHammock from "@/assets/images/resort/sunset-hammock.webp";
 
 /** `focus` is an optional Tailwind object-position class that sets which part shows when the photo is cropped. */
 export type Photo = { src: ImageMetadata; alt: string; focus?: string };
@@ -106,6 +108,8 @@ export const photos = {
   islandDuskHeadland: { src: islandDuskHeadland, alt: "Aerial view at dusk of the resort's main buildings on the headland, with fishing boats on the bay and the lights of the mainland beyond" },
   islandDuskVillas: { src: islandDuskVillas, alt: "Aerial view at dusk of the villas and their lit pools among the forest, beside the sandy beach" },
   islandDuskBay: { src: islandDuskBay, alt: "The bay at twilight under a pink sky, with two small islands and the lights of the mainland on the horizon" },
+  sunsetSwing: { src: sunsetSwing, alt: "A wooden swing hanging at the water’s edge on the beach at sunset, with the sun low over the sea and a forested headland beyond" },
+  sunsetHammock: { src: sunsetHammock, alt: "A hammock tied to a tree on the beach at sunset, with the sun setting over the bay" },
 } as const satisfies Record<string, Photo>;
 
 /**
