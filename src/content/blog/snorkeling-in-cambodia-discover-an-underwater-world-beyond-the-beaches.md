@@ -38,9 +38,13 @@ The island’s shallow reefs, rocky edges, coral formations, and sandy areas mak
 
 ### Koh Russey (Bamboo Island)
 
+![Outline of Koh Russey (Bamboo Island)](../../assets/blog/koh-russey-outline.svg)
+
 For travelers seeking a quieter and more exclusive snorkeling experience, **Koh Russey** offers a peaceful alternative to Cambodia’s larger islands. Surrounded by the calm waters of the Gulf of Thailand, the island provides excellent conditions for swimming, kayaking, paddleboarding, and snorkeling close to shore. While the coral reefs are more modest than those found around the remote islands such as Koh Tang, guests can still discover colourful tropical fish and enjoy the tranquility of an uncrowded marine environment. Staying at **Koh Russey Resort** allows visitors to combine luxury, nature, and easy access to some of Cambodia’s beautiful coastal waters, making it an ideal choice for couples, families, and anyone looking to unwind on a private island.
 
 ### Koh Tang
+
+![Outline of Koh Tang island](../../assets/blog/koh-tang-outline.svg)
 
 For experienced snorkelers or travellers joining a dedicated boat excursion, Koh Tang is widely regarded as one of Cambodia’s best underwater destinations.
 

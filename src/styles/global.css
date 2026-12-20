@@ -327,8 +327,13 @@ p {
 /* Island outlines: a picture whose file name ends "-outline.svg" is a small drawing that sits beside the text of its section. */
 .post-body p:has(> img[src*="-outline"]) {
   float: right;
-  width: min(40%, 14rem);
   margin: 0.25rem 0 1rem 1.75rem;
+}
+.post-body p:has(> img[src*="-outline"]) img {
+  width: auto;
+  height: auto;
+  max-width: min(40vw, 14rem);
+  max-height: 16rem;
 }
 .post-body h2,
 .post-body h3 {
@@ -337,8 +342,13 @@ p {
 @media (max-width: 34rem) {
   .post-body p:has(> img[src*="-outline"]) {
     float: none;
-    width: min(70%, 12rem);
-    margin: 1.5rem auto;
+    margin: 1.5rem 0;
+    text-align: center;
+  }
+  .post-body p:has(> img[src*="-outline"]) img {
+    max-width: 70%;
+    max-height: 14rem;
+    margin-inline: auto;
   }
 }
 
