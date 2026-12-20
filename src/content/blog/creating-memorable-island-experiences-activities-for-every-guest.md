@@ -4,6 +4,8 @@ seoTitle: "Creating Memorable Island Experiences: Activities for Every Guest - K
 description: "When you picture your perfect island escape in Cambodia, it’s about more than just a stunning beach and a comfy bed."
 date: 2025-07-01
 updated: 2025-08-10
+cover: ../../assets/blog/beach-relay-sunset.webp
+coverAlt: "A team playing a relay game on the beach at sunset"
 draft: false
 ---
 

@@ -5,6 +5,8 @@ description: "Cambodia is often celebrated for its ancient temples, vibrant cult
 date: 2026-07-24
 updated: 2026-12-19
 tags: ["Activities", "Snorkeling"]
+cover: ../../assets/blog/snorkelers-over-coral.webp
+coverAlt: "Aerial view of two snorkelers swimming over coral in deep blue water"
 draft: false
 ---
 

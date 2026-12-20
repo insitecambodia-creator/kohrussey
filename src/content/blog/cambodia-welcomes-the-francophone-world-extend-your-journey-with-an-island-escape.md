@@ -3,6 +3,8 @@ title: "Cambodia Welcomes the Francophone World: Extend Your Journey with an Isl
 seoTitle: "Cambodia Welcomes the Francophone World: Extend Your Journey with an Island Escape - Koh Russey Resort"
 description: "This autumn, Cambodia proudly welcomes the 20th Summit of La Francophonie, bringing together representatives and visitors from across the French-speaking world."
 date: 2026-09-08
+cover: ../../assets/blog/beach-aerial-sunset.jpg
+coverAlt: "Aerial view at sunset of the long sandy beach, the headland and the villas among the trees"
 draft: false
 ---
 
