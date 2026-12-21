@@ -16,6 +16,9 @@ export const gettingHerePage = {
     body: "Here, our receptionist will greet you with refreshments and hot or cold towels while our crew handles your luggage. The air-conditioned lounge offers comfortable seating, tables, and restrooms.",
     mapLabel: "The map",
     mapUrl: "https://maps.app.goo.gl/wNosMV39eBvTNDfy7",
+    /** Ream Lounge's own Google page (photos, reviews, directions). */
+    googleLabel: "Ream Lounge on Google",
+    googleUrl: "https://share.google/9x4OxtvzrLf1Cs4Ru",
   },
   schedules: {
     title: "Schedules",

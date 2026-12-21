@@ -30,8 +30,9 @@ import { button, link, prose } from "../lib/ui";
       <div class="md:col-span-7">
         <p data-reveal="rise" data-delay="1" class="font-display text-2xl leading-snug">{page.lounge.lead}</p>
         <p data-reveal="rise" data-delay="2" class:list={["mt-5 text-ink/85", prose]}>{page.lounge.body}</p>
-        <div data-reveal="rise" data-delay="2" class="mt-8">
+        <div data-reveal="rise" data-delay="2" class="mt-8 flex flex-wrap gap-3">
           <a href={page.lounge.mapUrl} target="_blank" rel="noopener noreferrer" class={button.dark}>{page.lounge.mapLabel}</a>
+          <a href={page.lounge.googleUrl} target="_blank" rel="noopener noreferrer" class={button.outline}>{page.lounge.googleLabel}</a>
         </div>
       </div>
     </section>
