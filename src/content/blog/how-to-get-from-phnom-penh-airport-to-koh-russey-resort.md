@@ -24,7 +24,7 @@ Plan on roughly **4 to 4½ hours** by car. For most of the way you follow the **
 **Koh Russey Resort does not arrange road transport**, so please organise your own car or minivan to Ream Lounge before you travel. For an early-morning arrival, we suggest:
 
 - **Book a private car or minivan in advance**, rather than looking for one at the arrivals hall. On a long drive it is the most comfortable option, and the quickest.
-- **Give the driver the destination: Ream Lounge**, Koh Russey Resort’s pier in Ream, near Sihanoukville. [Here is the map](https://maps.app.goo.gl/wNosMV39eBvTNDfy7).
+- **Give the driver the destination: Ream Lounge**, Koh Russey Resort’s pier in Ream, near Sihanoukville. [Here is the map](https://maps.app.goo.gl/wNosMV39eBvTNDfy7), and you will also find [Ream Lounge on Google](https://share.google/9x4OxtvzrLf1Cs4Ru), with photos and reviews.
 - **Ask whether the expressway toll is included** in the price you are quoted.
 - **Allow time after landing** for passport control and baggage before you set off.
 
