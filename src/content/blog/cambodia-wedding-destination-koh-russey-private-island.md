@@ -28,6 +28,10 @@ Say your vows on a private beach, under a flower-draped canopy, with the sun dip
 
 Capture the romance before the big day with a pre-wedding photoshoot surrounded by nature. Think golden hour light on the beach, cinematic drone shots over the sea, and intimate moments by your private villa pool.
 
+![A woman in a pale blue floral dress walking barefoot along the water’s edge at golden hour, holding her sandals](../../assets/images/resort/romantic-beach-walk.webp)
+![Sunset over the calm sea seen through hanging casuarina branches, with a forested headland on the right](../../assets/images/resort/romantic-sunset-branches.webp)
+![A smiling woman with a blue orchid in her hair, looking over her shoulder in the golden evening light](../../assets/images/resort/romantic-orchid-portrait.webp)
+
 ### 💌 Proposals
 
 Looking for the perfect place to pop the question? We’ve helped create unforgettable proposal moments on the sand, in candle-lit villas, during private sunset cruises — even in floating flower installations. At Koh Russey, we believe love deserves drama — the good kind.

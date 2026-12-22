@@ -100,6 +100,11 @@ const telegram = site.contact.telegram;
         <a href={telegram} target="_blank" rel="noopener noreferrer" class={button.dark}>{page.telegramLabel}</a>
         <a href={telLink(page.photos.phone)} class="ml-2 underline underline-offset-4">{page.photos.phone}</a>
       </div>
+      <div class="grid grid-cols-3 gap-2 md:col-span-12 md:mt-4 md:gap-5">
+        <Photo image={photos.romanticWalk} sizes="(min-width: 1152px) 360px, 33vw" class="aspect-[4/5]" />
+        <Photo image={photos.romanticSunset} sizes="(min-width: 1152px) 360px, 33vw" delay={1} class="aspect-[4/5] md:mt-10" />
+        <Photo image={photos.romanticPortrait} sizes="(min-width: 1152px) 360px, 33vw" delay={2} class="aspect-[4/5]" />
+      </div>
     </section>
 
     <section class="grid gap-8 border-t border-ink/15 py-16 md:grid-cols-12">

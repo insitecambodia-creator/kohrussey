@@ -49,6 +49,9 @@ import islandDuskVillas from "@/assets/images/resort/kohrussey-island-dusk3.webp
 import islandDuskBay from "@/assets/images/resort/kohrussey-island-dusk4.webp";
 import sunsetSwing from "@/assets/images/resort/sunset-swing.webp";
 import sunsetHammock from "@/assets/images/resort/sunset-hammock.webp";
+import romanticWalk from "@/assets/images/resort/romantic-beach-walk.webp";
+import romanticSunset from "@/assets/images/resort/romantic-sunset-branches.webp";
+import romanticPortrait from "@/assets/images/resort/romantic-orchid-portrait.webp";
 
 /** `focus` is an optional Tailwind object-position class that sets which part shows when the photo is cropped. */
 export type Photo = { src: ImageMetadata; alt: string; focus?: string };
@@ -110,6 +113,9 @@ export const photos = {
   islandDuskBay: { src: islandDuskBay, alt: "The bay at twilight under a pink sky, with two small islands and the lights of the mainland on the horizon" },
   sunsetSwing: { src: sunsetSwing, alt: "A wooden swing hanging at the water’s edge on the beach at sunset, with the sun low over the sea and a forested headland beyond" },
   sunsetHammock: { src: sunsetHammock, alt: "A hammock tied to a tree on the beach at sunset, with the sun setting over the bay" },
+  romanticWalk: { src: romanticWalk, alt: "A woman in a pale blue floral dress walking barefoot along the water’s edge at golden hour, holding her sandals" },
+  romanticSunset: { src: romanticSunset, alt: "Sunset over the calm sea seen through hanging casuarina branches, with a forested headland on the right" },
+  romanticPortrait: { src: romanticPortrait, alt: "A smiling woman with a blue orchid in her hair, looking over her shoulder in the golden evening light" },
 } as const satisfies Record<string, Photo>;
 
 /**
