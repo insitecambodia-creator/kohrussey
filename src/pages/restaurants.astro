@@ -2,9 +2,11 @@
 import Img from "../components/Img.astro";
 import MenuBlock from "../components/MenuBlock.astro";
 import Photo from "../components/Photo.astro";
+import RichText from "../components/RichText.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { images } from "../lib/images";
 import { restaurants, restaurantsIntro } from "../lib/menus";
+import { poolBreakfast } from "../lib/pool-breakfast";
 import { diningPhotos } from "../lib/stay-photos";
 import { prose } from "../lib/ui";
 ---
@@ -58,5 +60,27 @@ import { prose } from "../lib/ui";
         </article>
       ))
     }
+    <article id={poolBreakfast.id} class="scroll-mt-24 py-16">
+      <div class="grid gap-8 md:grid-cols-12">
+        <div class="md:col-span-4">
+          <h2 data-reveal="rise" class="text-3xl md:text-4xl">{poolBreakfast.title}</h2>
+          <div data-reveal="rise" data-delay="1" class:list={["mt-5 space-y-5 text-ink/85", prose]}>
+            {poolBreakfast.paragraphs.map((p) => <p><RichText text={p} /></p>)}
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-2 md:col-span-8 md:gap-5">
+          {
+            poolBreakfast.photos.map((p, i) => (
+              <Photo
+                image={p}
+                sizes="(min-width: 1152px) 360px, 33vw"
+                delay={i === 0 ? undefined : (i as 1 | 2)}
+                class:list={["aspect-[4/5]", i === 1 && "md:mt-10"]}
+              />
+            ))
+          }
+        </div>
+      </div>
+    </article>
   </div>
 </BaseLayout>
