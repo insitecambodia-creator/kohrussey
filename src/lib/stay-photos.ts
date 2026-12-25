@@ -52,6 +52,12 @@ import sunsetHammock from "@/assets/images/resort/sunset-hammock.webp";
 import romanticWalk from "@/assets/images/resort/romantic-beach-walk.webp";
 import romanticSunset from "@/assets/images/resort/romantic-sunset-branches.webp";
 import romanticPortrait from "@/assets/images/resort/romantic-orchid-portrait.webp";
+import frontEntrance from "@/assets/images/resort/front-entrance.webp";
+import frontGong from "@/assets/images/resort/front-gong.webp";
+import frontPavilionWalk from "@/assets/images/resort/front-pavilion-walk.webp";
+import nightVillas from "@/assets/images/resort/night-villas-aerial.webp";
+import nightMainBuildings from "@/assets/images/resort/night-main-buildings-aerial.webp";
+import nightBeach from "@/assets/images/resort/night-beach-aerial.webp";
 
 /** `focus` is an optional Tailwind object-position class that sets which part shows when the photo is cropped. */
 export type Photo = { src: ImageMetadata; alt: string; focus?: string };
@@ -116,6 +122,12 @@ export const photos = {
   romanticWalk: { src: romanticWalk, alt: "A woman in a pale blue floral dress walking barefoot along the water’s edge at golden hour, holding her sandals" },
   romanticSunset: { src: romanticSunset, alt: "Sunset over the calm sea seen through hanging casuarina branches, with a forested headland on the right" },
   romanticPortrait: { src: romanticPortrait, alt: "A smiling woman with a blue orchid in her hair, looking over her shoulder in the golden evening light" },
+  frontEntrance: { src: frontEntrance, alt: "The resort’s entrance: a timber-screened pavilion raised on tall wooden columns above a paved forecourt, with tropical planting in front and bicycles parked on the right" },
+  frontGong: { src: frontGong, alt: "A bronze gong on a wooden stand beside a still pool, with the garden and trees behind" },
+  frontPavilionWalk: { src: frontPavilionWalk, alt: "A man in white walking through the open timber pavilion, with rattan seats and the forest visible through the tall slatted walls" },
+  nightVillas: { src: nightVillas, alt: "Aerial view at night of the beachfront villas and their lit pools among the trees, with garden lights glowing along the lawn" },
+  nightMainBuildings: { src: nightMainBuildings, alt: "Aerial view at dusk of the main buildings, the water garden and the lit terrace with red loungers, beside the forested headland and the bay" },
+  nightBeach: { src: nightBeach, alt: "Aerial view at dusk of the beach and its lit trees, with waves rolling onto the sand and the deep blue sea" },
 } as const satisfies Record<string, Photo>;
 
 /**
