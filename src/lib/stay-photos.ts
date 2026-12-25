@@ -36,6 +36,10 @@ import horizonLawn from "@/assets/images/dining/horizon-lawn.webp";
 import pavilionOverPond from "@/assets/images/dining/pavilion-over-pond.webp";
 import beachShackDay from "@/assets/images/dining/beach-shack-day.webp";
 import beachShackDusk from "@/assets/images/dining/beach-shack-dusk.webp";
+import poolBreakfastWave from "@/assets/images/dining/pool-breakfast-wave.webp";
+import poolBreakfastEdge from "@/assets/images/dining/pool-breakfast-edge.webp";
+import poolBreakfastTray from "@/assets/images/dining/pool-breakfast-tray.webp";
+import poolBreakfastAerial from "@/assets/images/dining/pool-breakfast-aerial.webp";
 import beachDinnerCanopy from "@/assets/images/dining/beach-dinner-canopy.webp";
 import beachDinnerTorches from "@/assets/images/dining/beach-dinner-torches.webp";
 import arrivalPavilion from "@/assets/images/resort/arrival-pavilion-evening.webp";
@@ -106,6 +110,10 @@ export const photos = {
   pavilionOverPond: { src: pavilionOverPond, alt: "The restaurant pavilion above its pond in the golden evening light" },
   beachShackDay: { src: beachShackDay, alt: "The Beach Shack bar under its thatched roof, with loungers and parasols on the sand" },
   beachShackDusk: { src: beachShackDusk, alt: "The Beach Shack at dusk, with lanterns lit along the sand" },
+  poolBreakfastWave: { src: poolBreakfastWave, alt: "A guest waving from the pool beside a wooden breakfast tray floating at the infinity edge, with the sea behind" },
+  poolBreakfastEdge: { src: poolBreakfastEdge, alt: "A guest sitting on the pool edge beside a wooden tray of fruit, pastries and tea, looking out to the beach" },
+  poolBreakfastTray: { src: poolBreakfastTray, alt: "A guest wading through the pool carrying a wooden tray laden with a full breakfast, with sun loungers beyond" },
+  poolBreakfastAerial: { src: poolBreakfastAerial, alt: "Aerial view of two guests sharing breakfast from a tray floating at the pool’s edge, with the lawn and the beach beyond" },
   beachDinnerCanopy: { src: beachDinnerCanopy, alt: "A private dinner for two on the beach under white drapes, with the sea behind at dusk" },
   beachDinnerTorches: { src: beachDinnerTorches, alt: "A candlelit beach dinner for two under a canopy, with torches and the sea behind" },
   arrivalPavilion: { src: arrivalPavilion, alt: "The timber-clad arrival pavilion at dusk, lit from within beside the water" },
