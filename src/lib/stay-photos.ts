@@ -48,6 +48,10 @@ import gardenPathStoneWall from "@/assets/images/resort/garden-path-stone-wall.w
 import bayAerialDay from "@/assets/images/resort/bay-aerial-day.webp";
 import salmonWithCoconut from "@/assets/images/dining/salmon-with-coconut.webp";
 import horizonPondDay from "@/assets/images/dining/horizon-pond-day.webp";
+import reamFromPier from "@/assets/images/ream-lounge/from-the-pier.webp";
+import reamPierPath from "@/assets/images/ream-lounge/pier-path.webp";
+import reamWelcomeDrinks from "@/assets/images/ream-lounge/welcome-drinks.webp";
+import reamInterior from "@/assets/images/ream-lounge/interior.webp";
 import poolBreakfastVillaPool from "@/assets/images/dining/pool-breakfast-villa-pool.webp";
 import restaurantViewGlassDoors from "@/assets/images/dining/restaurant-view-glass-doors.webp";
 import beachDinnerCanopy from "@/assets/images/dining/beach-dinner-canopy.webp";
@@ -136,6 +140,18 @@ export const photos = {
     focus: "object-[50%_75%]",
   },
   horizonPondDay: { src: horizonPondDay, alt: "The Horizon Restaurant across its reflecting pool in the daytime, with a parasol on the terrace and a bright blue sky" },
+  reamFromPier: {
+    src: reamFromPier,
+    alt: "Ream Lounge seen from the pier: a low, glass-fronted building behind a lawn, with palm trees",
+    focus: "object-[40%_50%]",
+  },
+  reamPierPath: { src: reamPierPath, alt: "A stepping-stone path from Ream Lounge across the lawn to the pier, with boats and the sea beyond" },
+  reamWelcomeDrinks: { src: reamWelcomeDrinks, alt: "Two glasses of a green refreshment and rolled towels on a wooden tray in Ream Lounge, with tall windows onto the lawn and the pier" },
+  reamInterior: {
+    src: reamInterior,
+    alt: "Inside Ream Lounge: sofas along glass walls, a reception desk at the far end and the pier through the windows",
+    focus: "object-[50%_0%]",
+  },
   poolBreakfastVillaPool: { src: poolBreakfastVillaPool, alt: "A wooden tray of eggs, pastries, fruit, juice and tea floating in a villa pool, beside a covered timber terrace" },
   restaurantViewGlassDoors: { src: restaurantViewGlassDoors, alt: "The view from a restaurant table through open glass doors to a terrace with sofas, a parasol and the sea" },
   beachDinnerCanopy: { src: beachDinnerCanopy, alt: "A private dinner for two on the beach under white drapes, with the sea behind at dusk" },

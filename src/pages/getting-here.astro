@@ -9,6 +9,9 @@ import { gettingHerePage as page } from "../lib/getting-here";
 import { images } from "../lib/images";
 import { photos } from "../lib/stay-photos";
 import { button, link, prose } from "../lib/ui";
+
+// Ream Lounge, in the order a guest meets it: the building from the pier, the path to the boats, the welcome, the lounge.
+const loungePhotos = [photos.reamFromPier, photos.reamPierPath, photos.reamWelcomeDrinks, photos.reamInterior];
 ---
 
 <BaseLayout title={page.metaTitle} description={page.description}>
@@ -34,6 +37,17 @@ import { button, link, prose } from "../lib/ui";
           <a href={page.lounge.mapUrl} target="_blank" rel="noopener noreferrer" class={button.dark}>{page.lounge.mapLabel}</a>
           <a href={page.lounge.googleUrl} target="_blank" rel="noopener noreferrer" class={button.outline}>{page.lounge.googleLabel}</a>
         </div>
+      </div>
+      <div data-reveal-group class="grid grid-cols-2 gap-3 md:col-span-12 md:mt-6 md:grid-cols-4 md:gap-5">
+        {
+          loungePhotos.map((p, i) => (
+            <Photo
+              image={p}
+              sizes="(min-width: 1152px) 270px, (min-width: 768px) 25vw, 50vw"
+              class:list={["aspect-[9/10]", i % 2 === 1 && "md:mt-10"]}
+            />
+          ))
+        }
       </div>
     </section>
 
