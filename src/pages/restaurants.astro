@@ -43,9 +43,13 @@ import { prose } from "../lib/ui";
                 {r.description}
               </p>
               <div class="mt-8 space-y-4">
-                {diningPhotos[r.id].map((p) => (
-                  <Photo image={p} sizes="(min-width: 1152px) 360px, (min-width: 768px) 33vw, 100vw" natural />
-                ))}
+                {diningPhotos[r.id].map((p) =>
+                  p.focus ? (
+                    <Photo image={p} sizes="(min-width: 1152px) 360px, (min-width: 768px) 33vw, 100vw" class="aspect-[4/5]" />
+                  ) : (
+                    <Photo image={p} sizes="(min-width: 1152px) 360px, (min-width: 768px) 33vw, 100vw" natural />
+                  ),
+                )}
               </div>
             </div>
             <div class="md:col-span-8">

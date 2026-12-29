@@ -40,6 +40,16 @@ import poolBreakfastWave from "@/assets/images/dining/pool-breakfast-wave.webp";
 import poolBreakfastEdge from "@/assets/images/dining/pool-breakfast-edge.webp";
 import poolBreakfastTray from "@/assets/images/dining/pool-breakfast-tray.webp";
 import poolBreakfastAerial from "@/assets/images/dining/pool-breakfast-aerial.webp";
+import villaPoolToBeach from "@/assets/images/resort/villa-pool-to-beach.webp";
+import villaBathroomTub from "@/assets/images/resort/villa-bathroom-stone-tub.webp";
+import villaPoolGarden from "@/assets/images/resort/villa-pool-garden.webp";
+import villaPoolGlassDoors from "@/assets/images/resort/villa-pool-glass-doors.webp";
+import gardenPathStoneWall from "@/assets/images/resort/garden-path-stone-wall.webp";
+import bayAerialDay from "@/assets/images/resort/bay-aerial-day.webp";
+import salmonWithCoconut from "@/assets/images/dining/salmon-with-coconut.webp";
+import horizonPondDay from "@/assets/images/dining/horizon-pond-day.webp";
+import poolBreakfastVillaPool from "@/assets/images/dining/pool-breakfast-villa-pool.webp";
+import restaurantViewGlassDoors from "@/assets/images/dining/restaurant-view-glass-doors.webp";
 import beachDinnerCanopy from "@/assets/images/dining/beach-dinner-canopy.webp";
 import beachDinnerTorches from "@/assets/images/dining/beach-dinner-torches.webp";
 import arrivalPavilion from "@/assets/images/resort/arrival-pavilion-evening.webp";
@@ -114,6 +124,20 @@ export const photos = {
   poolBreakfastEdge: { src: poolBreakfastEdge, alt: "A guest sitting on the pool edge beside a wooden tray of fruit, pastries and tea, looking out to the beach" },
   poolBreakfastTray: { src: poolBreakfastTray, alt: "A guest wading through the pool carrying a wooden tray laden with a full breakfast, with sun loungers beyond" },
   poolBreakfastAerial: { src: poolBreakfastAerial, alt: "Aerial view of two guests sharing breakfast from a tray floating at the pool’s edge, with the lawn and the beach beyond" },
+  villaPoolToBeach: { src: villaPoolToBeach, alt: "A villa’s private pool beside a covered terrace, with the lawn, the beach and the sea beyond" },
+  villaBathroomTub: { src: villaBathroomTub, alt: "A villa bathroom with a freestanding stone bathtub and a wooden stool, in front of floor-to-ceiling slatted blinds" },
+  villaPoolGarden: { src: villaPoolGarden, alt: "A villa and its private pool behind tropical plants, with a parasol and sun loungers on the terrace" },
+  villaPoolGlassDoors: { src: villaPoolGlassDoors, alt: "A long private pool in the morning sun beside a villa’s glass doors, with the forest behind" },
+  gardenPathStoneWall: { src: gardenPathStoneWall, alt: "A paved garden path beside a dry-stone wall, between frangipani and tall trees" },
+  bayAerialDay: { src: bayAerialDay, alt: "Aerial view of the resort’s curved beach and the forested headland, with turquoise water in the bay" },
+  salmonWithCoconut: {
+    src: salmonWithCoconut,
+    alt: "A pan-fried salmon fillet with a creamy purée and salad, served beside a fresh coconut",
+    focus: "object-[50%_75%]",
+  },
+  horizonPondDay: { src: horizonPondDay, alt: "The Horizon Restaurant across its reflecting pool in the daytime, with a parasol on the terrace and a bright blue sky" },
+  poolBreakfastVillaPool: { src: poolBreakfastVillaPool, alt: "A wooden tray of eggs, pastries, fruit, juice and tea floating in a villa pool, beside a covered timber terrace" },
+  restaurantViewGlassDoors: { src: restaurantViewGlassDoors, alt: "The view from a restaurant table through open glass doors to a terrace with sofas, a parasol and the sea" },
   beachDinnerCanopy: { src: beachDinnerCanopy, alt: "A private dinner for two on the beach under white drapes, with the sea behind at dusk" },
   beachDinnerTorches: { src: beachDinnerTorches, alt: "A candlelit beach dinner for two under a canopy, with torches and the sea behind" },
   arrivalPavilion: { src: arrivalPavilion, alt: "The timber-clad arrival pavilion at dusk, lit from within beside the water" },
@@ -156,7 +180,7 @@ export const villaPhotos: Record<string, Photo[]> = {
 
 /** Photos shown beside each restaurant's menu, keyed by the restaurant id in menus.ts. */
 export const diningPhotos: Record<"horizon" | "beach-shack", Photo[]> = {
-  horizon: [photos.horizonPond, photos.horizonInterior, photos.horizonTableView],
+  horizon: [photos.horizonPond, photos.horizonInterior, photos.horizonTableView, photos.salmonWithCoconut],
   "beach-shack": [photos.beachShackDay, photos.beachShackDusk],
 };
 

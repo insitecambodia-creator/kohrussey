@@ -8,6 +8,6 @@ export const poolBreakfast = {
     "A breakfast tray that floats beside you in your own private pool, with the beach just beyond. It is a room-service option for guests staying in our [private pool villas](/villas/).",
     "It is available to villa guests only, at an extra charge. Please order it the day before.",
   ],
-  // The three photos taken in a villa pool. The fourth (a tray in the shared pool) stays in the gallery only.
-  photos: [photos.poolBreakfastWave, photos.poolBreakfastEdge, photos.poolBreakfastAerial],
+  // Photos taken in a villa pool. The aerial one (with a child) and the tray in the shared pool stay in the gallery only.
+  photos: [photos.poolBreakfastVillaPool, photos.poolBreakfastWave, photos.poolBreakfastEdge],
 };
