@@ -234,6 +234,12 @@ The step-by-step go-live list (securing accounts, the domain, build variables, S
 (`googleVerification`: one tag everywhere, a second on the French and Chinese pages only, as on the old site); `PUBLIC_GTM_ID` adds a Google Tag Manager container (it carries Google Analytics 4 and the Ads tag; it starts after the page has loaded and the visitor touches the page, or after three seconds, so the speed scores are unaffected); `public/_headers`
 holds the security and caching headers.
 
+## Reviews on the home page
+
+The "What the World Says About Us" block shows the first three entries of `reviews` in `src/lib/content.ts` (the first one large). To add a
+Google review, paste it at the top of the list with `source: "Google"`; the older ones move out of view but stay in the file. Quotes go in word for
+word. A blank line (`\n\n`) starts a new paragraph.
+
 ## Analytics events
 
 With `PUBLIC_GTM_ID` set, the site tells Google Tag Manager about the actions that matter. Each is one entry in the

@@ -49,13 +49,36 @@ export const location = {
   body: "Koh Russey is part of the stunning Koh Rong archipelago in Cambodia’s Gulf of Thailand. Just a short boat ride from the mainland, our island sits in a turquoise stretch of water surrounded by pristine beaches and lush tropical landscapes. Its peaceful setting offers the perfect balance: close enough to explore the beauty and culture of the Koh Rong islands, yet secluded enough to feel like your own private paradise.",
 };
 
-// Short excerpts from guest reviews shown on the current site.
-export const reviews = [
+// Guest reviews. The home page shows the first three (the first one large), so to add a new review put it at the
+// top of the list; the older ones stay below, unused. Quotes are word for word, spelling included. `source` is
+// where the review was posted; the home page says "Google review" for "Google". Start a new paragraph with a blank line.
+export type Review = { author: string; title?: string; source?: "Google"; quote: string };
+
+export const reviews: Review[] = [
+  {
+    author: "Fritzi S",
+    source: "Google",
+    // The first three sentences of the review.
+    quote: "That was a treat! The service was just perfect, we felt more than comfortable all the time. Also the food was great!",
+  },
+  {
+    author: "Ngy Hieng Kim",
+    source: "Google",
+    quote:
+      "A beautiful resort with a stunning 1.2-kilometre beach and plenty of enjoyable activities. Snorkeling was our favourite, with breathtaking schools of fish and fascinating marine life. A special thank you to Mr. Hak for making the experience even more memorable.\n\nThe staff were incredibly welcoming, attentive, and helpful, while the food was delicious and beautifully presented. Our One-Bedroom Garden Villa with a private pool offered exceptional privacy and tranquillity.\n\nA perfect destination to unwind, escape daily stress, and enjoy quality time together. We left with wonderful memories and would highly recommend this resort to anyone seeking a peaceful getaway.",
+  },
+  {
+    author: "J Nanton",
+    source: "Google",
+    quote:
+      "Beautiful, secluded resort with the warmest of staff to take care of your every requirement with a smile. It rained during my visit, but the warm and friendly greetings of all of the personnel on site made what could have been a weather-disappointing holiday into a really nice retreat. I highly recommend this place to anyone in seek of serenity, privacy and beauty. A special acknowledgement to Ezekiel for going above and beyond his responsibility and helping to prepare things before, during and after my stay. He\u2019s an asset to the resort.",
+  },
+  // Older reviews, copied from the previous site.
   {
     author: "Simon E.",
     title: "Tranquil haven",
     quote:
-      "It’s a tranquil haven with beautiful architecture and views, wonderful staff, an exceptionally large and gorgeous pool, good food (esp breakfast) etc. etc. 100% recommendable.",
+      "It\u2019s a tranquil haven with beautiful architecture and views, wonderful staff, an exceptionally large and gorgeous pool, good food (esp breakfast) etc. etc. 100% recommendable.",
   },
   {
     author: "Malcolm Wilkes",

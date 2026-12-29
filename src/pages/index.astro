@@ -37,7 +37,8 @@ const pillars = [
   },
 ];
 
-const [featuredReview, ...otherReviews] = reviews;
+const [featuredReview, ...otherReviews] = reviews.slice(0, 3);
+const googleLabel = (r: { source?: string }) => (r.source === "Google" ? "Google review" : undefined);
 const jsonLd = await homeSchema(Astro.site, site.description, "en");
 ---
 
@@ -189,27 +190,47 @@ const jsonLd = await homeSchema(Astro.site, site.description, "en");
     </div>
   </section>
 
-  <section class="mx-auto mt-28 max-w-6xl px-4">
-    <figure data-reveal="rise">
+  <section class="mx-auto mt-28 max-w-6xl px-4" aria-labelledby="guest-reviews">
+    <div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-b border-ink/15 pb-6">
+      <h2 id="guest-reviews" data-reveal="rise" class="text-3xl md:text-4xl">What the World Says About Us</h2>
+      <p data-reveal="rise" data-delay="1" class="text-sm text-ink/70">Guest reviews on Google</p>
+    </div>
+    <figure data-reveal="rise" class="mt-12">
       <blockquote class="max-w-[40ch] font-display text-3xl leading-snug md:text-4xl">
         &ldquo;{featuredReview.quote}&rdquo;
       </blockquote>
       <figcaption class="mt-6 text-sm text-ink/70">
-        {featuredReview.author}, {featuredReview.title}
+        <span class="font-medium text-ink">{featuredReview.author}</span>
+        {googleLabel(featuredReview) && <span> &middot; {googleLabel(featuredReview)}</span>}
+        {featuredReview.title && <span>, {featuredReview.title}</span>}
       </figcaption>
     </figure>
     <div data-reveal-group class="mt-14 grid gap-10 border-t border-ink/15 pt-8 md:grid-cols-2">
       {
         otherReviews.map((r) => (
           <figure>
-            <blockquote class:list={["text-ink/85", prose]}>&ldquo;{r.quote}&rdquo;</blockquote>
-            <figcaption class="mt-3 text-sm text-ink/70">
-              {r.author}, {r.title}
+            <blockquote class:list={["space-y-4 text-ink/85", prose]}>
+              {r.quote.split("\n\n").map((para, n, all) => (
+                <p>
+                  {n === 0 && <>&ldquo;</>}
+                  {para}
+                  {n === all.length - 1 && <>&rdquo;</>}
+                </p>
+              ))}
+            </blockquote>
+            <figcaption class="mt-4 text-sm text-ink/70">
+              <span class="font-medium text-ink">{r.author}</span>
+              {googleLabel(r) && <span> &middot; {googleLabel(r)}</span>}
+              {r.title && <span>, {r.title}</span>}
             </figcaption>
           </figure>
         ))
       }
     </div>
+    <p data-reveal="rise" class="mt-12 flex flex-wrap gap-x-8 gap-y-2 text-sm">
+      <a href={site.contact.mapUrl} target="_blank" rel="noopener noreferrer" class={link}>Read more reviews on Google</a>
+      <a href="/reviews/" class={link}>Reviews &amp; media mentions</a>
+    </p>
   </section>
 
   <section class="mx-auto mt-28 max-w-6xl px-4">

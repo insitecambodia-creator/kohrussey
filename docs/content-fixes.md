@@ -5,7 +5,7 @@ wording was changed. To undo one, edit the file named in each section (the text 
 
 Left exactly as written on purpose:
 
-- The three guest reviews on the homepage (`src/lib/content.ts`). They are quotes, so "esp breakfast" and "etc. etc." stay.
+- The guest reviews on the homepage (`src/lib/content.ts`). They are quotes, so "esp breakfast", "etc. etc." and "in seek of serenity" stay. The home page shows the first three: Fritzi S (the first three sentences only), Ngy Hieng Kim and J Nanton, copied from Google reviews. The reviews name two staff ("Mr. Hak", "Ezekiel"); the guests wrote that, so it stays unless the resort prefers otherwise. The three older reviews from the previous site stay in the file, unused. Permission from the reviewers was not recorded.
 - Dish and place names that have more than one accepted spelling, such as "Loklak" and "Pétanque".
 - Wording that is awkward but not wrong.
 
