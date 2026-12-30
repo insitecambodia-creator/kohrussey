@@ -174,6 +174,6 @@ export const catalogDownload = {
   file: "/downloads/koh-russey-activities-guide.pdf",
   fileLabel: "Download the PDF",
   ready: "Thank you. Your catalog of activities is ready.",
-  privacy: "We use your details to send you the catalog and to follow up about your visit.",
+  privacy: "We use your details to follow up about your visit. Read our [privacy policy](/privacy/).",
   coverAlt: "Cover of the Koh Russey Resort activities catalog: a kayaker paddling at sunset beside a wooded headland, with the title Design your journey as you want",
 };

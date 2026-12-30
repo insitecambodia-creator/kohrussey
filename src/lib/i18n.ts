@@ -26,6 +26,8 @@ export const ui: Record<
     whatsapp: string;
     whatsappMessage: string;
     copyright: string;
+    /** The footer link to the privacy policy, which is in English only. */
+    privacy: string;
     /** The menu on this language's pages; null means the English menu in lib/site.ts. */
     nav: Link[] | null;
   }
@@ -39,6 +41,7 @@ export const ui: Record<
     whatsapp: "Message us on WhatsApp",
     whatsappMessage: "Hello! I'd like to ask about staying at Koh Russey Resort.",
     copyright: "© Koh Russey Resort. All rights reserved.",
+    privacy: "Privacy policy",
     nav: null,
   },
   fr: {
@@ -50,6 +53,7 @@ export const ui: Record<
     whatsapp: "Écrivez-nous sur WhatsApp",
     whatsappMessage: "Bonjour ! J’aimerais avoir des informations sur un séjour au Koh Russey Resort.",
     copyright: "© Koh Russey Resort. Tous droits réservés.",
+    privacy: "Politique de confidentialité",
     nav: [{ href: "/gallery/", label: "Galerie" }],
   },
   zh: {
@@ -61,6 +65,7 @@ export const ui: Record<
     whatsapp: "通过 WhatsApp 联系我们",
     whatsappMessage: "你好！我想了解入住 Koh Russey Resort 的相关信息。",
     copyright: "© Koh Russey Resort 版权所有。",
+    privacy: "隐私政策",
     nav: [{ href: "/gallery/", label: "图库" }],
   },
 };

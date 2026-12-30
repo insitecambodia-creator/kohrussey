@@ -3,6 +3,7 @@ import ActivityFeature from "../components/ActivityFeature.astro";
 import EnquiryForm from "../components/EnquiryForm.astro";
 import Img from "../components/Img.astro";
 import Photo from "../components/Photo.astro";
+import RichText from "../components/RichText.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import guideCover from "../assets/images/activities-guide-cover.webp";
 import { activitiesPage, activityBlocks, activityRates, catalogDownload as guide, featuredActivities } from "../lib/activities";
@@ -128,7 +129,7 @@ const rowPhotos: Record<string, (typeof images)[keyof typeof images]> = {
                 { type: "checks", label: "Stay in touch", name: "consent", options: ["Send me news and offers by email"] },
               ]}
             />
-            <p class="mt-5 max-w-[56ch] text-xs text-ink/70">{guide.privacy}</p>
+            <p class="mt-5 max-w-[56ch] text-xs text-ink/70"><RichText text={guide.privacy} /></p>
           </div>
         </section>
       )

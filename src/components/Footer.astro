@@ -58,7 +58,8 @@ const c = site.contact;
       <p><a href={whatsappLink(t.whatsappMessage)} target="_blank" rel="noopener noreferrer" class={item}>{t.whatsapp}</a></p>
     </address>
   </div>
-  <div class="border-t border-salt/15 py-5 text-center text-xs text-salt/60">
-    {t.copyright}
+  <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 border-t border-salt/15 px-4 py-5 text-center text-xs text-salt/60">
+    <span>{t.copyright}</span>
+    <a href="/privacy/" hreflang="en" class={item}>{t.privacy}</a>
   </div>
 </footer>
