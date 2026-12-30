@@ -38,7 +38,7 @@ export const privacySections: PrivacySection[] = [
       "**When you download our activities catalog:** your first and last name, your email, the date you expect to visit, and whether you ticked “Send me news and offers by email”. Our reservations team uses it to follow up about your visit. If you ticked the box, we may also send you news and offers. The catalog itself opens on the page straight away.",
       "**When you book:** the booking page is run by Exely. What you type there goes to Exely and to us, so we can confirm your stay. Exely explains how it handles your details in its own privacy policy.",
       "**When you message or call us** by WhatsApp, Telegram, phone or email: we see your number or username and what you send, and we keep the conversation so we can look after your stay.",
-      "**When you browse the site:** we use Google Tag Manager and Google Analytics to count visits and see which pages help. They record things like the pages you open, your device and browser, your approximate location, how you found us, and whether you tap a phone, email, WhatsApp or booking link. They do not receive what you type into our forms.",
+      "**When you browse the site:** we use Google Tag Manager and Google Analytics to count visits and see which pages help. They record things like the pages you open, your device and browser, your approximate location, how you found us, and whether you tap a phone, email, WhatsApp or booking link. They do not receive what you type into our forms. Our Google tags also tell Google Ads whether a visit that began with one of our adverts led to an enquiry or a booking.",
     ],
   },
   {
@@ -59,7 +59,7 @@ export const privacySections: PrivacySection[] = [
   {
     title: "Cookies",
     paragraphs: [
-      "Google Tag Manager and Google Analytics use cookies and similar technology to recognise a browser from one visit to the next. They start once you scroll, tap or press a key on a page, or after a few seconds. The booking page may set cookies of its own.",
+      "Google Tag Manager, Google Analytics and Google Ads use cookies and similar technology to recognise a browser from one visit to the next. They start once you scroll, tap or press a key on a page, or after a few seconds. The booking page may set cookies of its own.",
       "The site works without them. You can block or delete cookies in your browser settings, or install Google’s [opt-out add-on](https://tools.google.com/dlpage/gaoptout).",
     ],
   },
