@@ -1,12 +1,18 @@
 ---
 import ActivityFeature from "../components/ActivityFeature.astro";
+import EnquiryForm from "../components/EnquiryForm.astro";
 import Img from "../components/Img.astro";
 import Photo from "../components/Photo.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { activitiesPage, activityBlocks, activityRates, featuredActivities } from "../lib/activities";
+import guideCover from "../assets/images/activities-guide-cover.webp";
+import { activitiesPage, activityBlocks, activityRates, catalogDownload as guide, featuredActivities } from "../lib/activities";
 import { images } from "../lib/images";
+import { site } from "../lib/site";
 import { photos } from "../lib/stay-photos";
-import { prose } from "../lib/ui";
+import { button, prose } from "../lib/ui";
+
+// The catalog form only appears once its n8n webhook address is set.
+const guideOn = Boolean(site.forms.downloadsWebhookUrl);
 
 const { intro } = activitiesPage;
 
@@ -43,6 +49,13 @@ const rowPhotos: Record<string, (typeof images)[keyof typeof images]> = {
       <p class="hero-rise mt-5 max-w-[46ch] text-lg text-salt/90" style="--d: 0.7s">
         {activitiesPage.subtitle}
       </p>
+      {
+        guideOn && (
+          <div class="hero-rise mt-8" style="--d: 1s">
+            <a href="#guide" class={button.accent}>{guide.jumpLabel}</a>
+          </div>
+        )
+      }
     </div>
   </section>
 
@@ -85,6 +98,41 @@ const rowPhotos: Record<string, (typeof images)[keyof typeof images]> = {
         {activityRates.body}
       </p>
     </section>
+
+    {guideOn && <span id="catalog" class="block scroll-mt-24" aria-hidden="true" />}
+    {
+      guideOn && (
+        <section id="guide" class="scroll-mt-24 grid items-center gap-10 border-t border-ink/15 py-16 md:grid-cols-12 md:gap-12 md:py-20">
+          <Photo
+            image={{ src: guideCover, alt: guide.coverAlt }}
+            sizes="(min-width: 1152px) 540px, (min-width: 768px) 48vw, 100vw"
+            class="aspect-[7/5] md:col-span-6"
+          />
+          <div class="min-w-0 md:col-span-6">
+            <h2 data-reveal="rise" class="text-3xl md:text-4xl">{guide.title}</h2>
+            <p data-reveal="rise" data-delay="1" class:list={["mt-4 text-ink/85", prose]}>{guide.body}</p>
+            <EnquiryForm
+              id="guide-form"
+              subject="Activities guide download"
+              webhook={site.forms.downloadsWebhookUrl}
+              emailResort={false}
+              downloadHref={guide.file}
+              downloadLabel={guide.fileLabel}
+              downloadMessage={guide.ready}
+              submitLabel={guide.submitLabel}
+              class="mt-8"
+              fields={[
+                { type: "name", label: "Name *" },
+                { type: "email", label: "Email *", name: "email", required: true },
+                { type: "date", label: "Expected date of your visit * (an approximate date is fine)", name: "visit_date", required: true },
+                { type: "checks", label: "Stay in touch", name: "consent", options: ["Send me news and offers by email"] },
+              ]}
+            />
+            <p class="mt-5 max-w-[56ch] text-xs text-ink/70">{guide.privacy}</p>
+          </div>
+        </section>
+      )
+    }
 
     <section class="grid gap-8 border-t border-ink/15 py-12 md:grid-cols-12 md:gap-10">
       <h2 data-reveal="rise" class="text-3xl md:col-span-4">Snorkeling guidelines</h2>

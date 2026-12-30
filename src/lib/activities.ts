@@ -2,7 +2,7 @@
 // "activities-on-the-island" page. Typos in the original (missing spaces and
 // the like) were corrected; see docs/content-fixes.md.
 //
-// Left out on purpose: the "Download the catalog" form (needs a backend and the PDF).
+// The "Download the catalog" form is now in `catalogDownload` below; it shows only while its n8n webhook is set (see site.ts).
 
 export type ActivityBlock = {
   /** Anchor, for example /activities#khmer-cooking-class. */
@@ -161,4 +161,19 @@ export const featuredActivities = {
       label: "3 Hours",
     },
   ],
+};
+
+/** The "Download our catalog of activities" form. The heading is the old site's; the rest is new wording. */
+export const catalogDownload = {
+  title: "Download our catalog of activities",
+  /** The button near the top of the page that jumps to the form. */
+  jumpLabel: "Download the catalog",
+  body: "Our island activities in one PDF, to read before you arrive or to share with your group. Tell us where to send news about your visit and when you plan to come, and the download appears right here.",
+  submitLabel: "Get the catalog",
+  /** The PDF is public/downloads/koh-russey-activities-guide.pdf. Replace the file, keep the name. */
+  file: "/downloads/koh-russey-activities-guide.pdf",
+  fileLabel: "Download the PDF",
+  ready: "Thank you. Your catalog of activities is ready.",
+  privacy: "We use your details to send you the catalog and to follow up about your visit.",
+  coverAlt: "Cover of the Koh Russey Resort activities catalog: a kayaker paddling at sunset beside a wooded headland, with the title Design your journey as you want",
 };

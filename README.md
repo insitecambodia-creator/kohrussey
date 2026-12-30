@@ -36,6 +36,7 @@ On Cloudflare's Workers & Pages (Workers Builds), leave **Root directory** as `/
 | `PUBLIC_ALLOW_INDEXING` | `true` to let search engines in. Leave it unset until launch (see Indexing below).               |
 | `PUBLIC_LEADS_WEBHOOK_URL` | Production URL of the n8n Webhook node that adds each enquiry to the Google Sheet (see Forms below). |
 | `PUBLIC_WEB3FORMS_KEY`  | Optional access key that also emails each enquiry to the resort (see Forms below). With neither this nor the webhook, the forms open the visitor's email app. |
+| `PUBLIC_DOWNLOADS_WEBHOOK_URL` | Production URL of the n8n Webhook node for the activities catalog download (see Activities catalog below). Empty: the download form is hidden. |
 
 Every page is a folder with an `index.html` and links end in a slash (`/villas/`), which all static
 hosts serve as is. The old WordPress addresses are listed in `redirects.mjs`. The build turns each
@@ -233,6 +234,18 @@ The step-by-step go-live list (securing accounts, the domain, build variables, S
 [`docs/launch.md`](docs/launch.md). The Google Search Console ownership tags are in `src/lib/site.ts`
 (`googleVerification`: one tag everywhere, a second on the French and Chinese pages only, as on the old site); `PUBLIC_GTM_ID` adds a Google Tag Manager container (it carries Google Analytics 4 and the Ads tag; it starts after the page has loaded and the visitor touches the page, or after three seconds, so the speed scores are unaffected); `public/_headers`
 holds the security and caching headers.
+
+## Activities catalog (PDF download)
+
+The Activities page has a "Download our catalog of activities" form (name, email, expected date of visit). It posts to its own n8n
+workflow, "Website: activities guide downloads", which adds a row to the **Downloads** tab of the leads sheet and sends no email or
+Telegram alert, so downloads never mix with enquiries. After a successful post the form is replaced by a download button.
+
+- The form, and the button at the top of the page, show only while `PUBLIC_DOWNLOADS_WEBHOOK_URL` is set (the workflow's Production URL).
+- The PDF is `public/downloads/koh-russey-activities-guide.pdf`. To publish a new edition, replace that file and keep the name, so
+  links already shared keep working. The cover shown beside the form is `src/assets/images/activities-guide-cover.webp`
+  (the PDF's first page; make a new one if the cover changes).
+- `public/_headers` tells search engines not to index the PDF. The link is not shown until the form is sent, but anyone given the address can open it.
 
 ## Reviews on the home page
 

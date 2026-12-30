@@ -18,9 +18,29 @@ interface Props {
   fields: Field[];
   submitLabel?: string;
   class?: string;
+  /** Send this form's messages here instead of the main enquiries webhook (used by the catalog download form). */
+  webhook?: string;
+  /** False for forms that are not enquiries: the resort is not emailed through Web3Forms. */
+  emailResort?: boolean;
+  /** A file to offer once the form is sent. The link stays hidden until then. */
+  downloadHref?: string;
+  downloadLabel?: string;
+  /** The line shown with the download link. */
+  downloadMessage?: string;
 }
 
-const { id, subject, fields, submitLabel = "Submit", class: className = "" } = Astro.props;
+const {
+  id,
+  subject,
+  fields,
+  submitLabel = "Submit",
+  class: className = "",
+  webhook = site.forms.webhookUrl,
+  emailResort = true,
+  downloadHref,
+  downloadLabel = "Download",
+  downloadMessage = "Thank you. Your download is ready.",
+} = Astro.props;
 
 const input =
   "w-full border border-ink/30 bg-white px-3 py-2.5 text-ink placeholder:text-ink/50 focus:border-ink";
@@ -31,8 +51,8 @@ const legend = "mb-2 block text-sm font-medium";
   id={id}
   data-enquiry
   data-subject={subject}
-  data-key={site.forms.accessKey || undefined}
-  data-webhook={site.forms.webhookUrl || undefined}
+  data-key={(emailResort && site.forms.accessKey) || undefined}
+  data-webhook={webhook || undefined}
   data-email={site.contact.email}
   method="post"
   class:list={["space-y-6", className]}
@@ -94,10 +114,19 @@ const legend = "mb-2 block text-sm font-medium";
   {/* Spam trap: people never see or tick this; many bots do. */}
   <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" class="hidden" />
 
-  <div class="flex flex-wrap items-center gap-4">
+  <div data-actions class="flex flex-wrap items-center gap-4">
     <button type="submit" class={button.dark}>{submitLabel}</button>
     <p data-status role="status" aria-live="polite" class="text-sm text-ink/80"></p>
   </div>
+
+  {
+    downloadHref && (
+      <div data-download hidden class="space-y-5">
+        <p class="font-display text-2xl leading-snug">{downloadMessage}</p>
+        <a href={downloadHref} download class={button.dark}>{downloadLabel}</a>
+      </div>
+    )
+  }
 </form>
 
 <script>
@@ -195,7 +224,15 @@ const legend = "mb-2 block text-sm font-medium";
         const results = await Promise.allSettled(sends.map((send) => send.then((r) => (r.ok ? r : Promise.reject(new Error(String(r.status)))))));
         if (results.some((r) => r.status === "fulfilled")) {
           form.reset();
-          say("Thank you. Your message has been sent and our team will be in touch.");
+          // A form that offers a file swaps itself for the download link.
+          const download = form.querySelector<HTMLElement>("[data-download]");
+          if (download) {
+            for (const part of form.querySelectorAll<HTMLElement>("[data-field], [data-actions]")) part.hidden = true;
+            download.hidden = false;
+            download.querySelector<HTMLAnchorElement>("a")?.focus();
+          } else {
+            say("Thank you. Your message has been sent and our team will be in touch.");
+          }
           // Tells Google Tag Manager (when it is set up) that a real enquiry was sent: one event per form, only on success.
           const layer = (window as typeof window & { dataLayer?: Record<string, unknown>[] }).dataLayer;
           layer?.push({ event: "generate_lead", form_id: form.id, form_name: subject });

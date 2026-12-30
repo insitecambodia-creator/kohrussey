@@ -36,6 +36,9 @@ export const site = {
   forms: {
     webhookUrl: (import.meta.env.PUBLIC_LEADS_WEBHOOK_URL as string | undefined) ?? "",
     accessKey: (import.meta.env.PUBLIC_WEB3FORMS_KEY as string | undefined) ?? "",
+    // The activities catalog form. Its own n8n webhook, so downloads stay apart from enquiries. The form and its
+    // buttons only appear on the Activities page while this is set.
+    downloadsWebhookUrl: (import.meta.env.PUBLIC_DOWNLOADS_WEBHOOK_URL as string | undefined) ?? "",
   },
   // Search engines stay out until the redesign is ready to go live (PUBLIC_ALLOW_INDEXING=true).
   allowIndexing: import.meta.env.PUBLIC_ALLOW_INDEXING === "true",

@@ -12,3 +12,8 @@
 
 /audio/*
   Cache-Control: public, max-age=2592000
+
+# The activities catalog: kept out of search results (it is offered through the form on the Activities page).
+/downloads/*
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=3600
