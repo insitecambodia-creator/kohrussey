@@ -41,14 +41,12 @@
 
   /* 1 cover */
   .cover img.bg { position: absolute; inset: 0; width: 400px; height: 800px; object-fit: cover; }
-  .cover .shade { position: absolute; left: 0; right: 0; bottom: 0; height: 560px; background: linear-gradient(to bottom, rgba(19,33,54,0) 0%, rgba(19,33,54,0.72) 48%, rgba(19,33,54,0.94) 100%); }
-  .cover .topshade { position: absolute; left: 0; right: 0; top: 0; height: 190px; background: linear-gradient(to bottom, rgba(19,33,54,0.7) 0%, rgba(19,33,54,0) 100%); }
   .cover .logo { position: absolute; left: 28px; top: 34px; height: 58px; width: auto; }
   .cover .text { position: absolute; left: 28px; right: 28px; bottom: 54px; color: #fff; }
   .cover h1 { font-size: 60px; line-height: 1.02; }
   .cover .sub { margin-top: 18px; font-size: 20px; line-height: 1.35; color: #fff; }
   .cover .rule { width: 48px; height: 3px; background: var(--gold); margin: 26px 0 16px; }
-  .cover .meta { font-size: 14px; color: rgba(255,255,255,0.82); line-height: 1.5; }
+  .cover .meta { font-size: 14px; color: #D4D7DB; line-height: 1.5; }
 
   /* 2 at a glance */
   .glance h2 { position: absolute; top: 56px; left: 28px; right: 28px; color: #fff; font-size: 38px; }
@@ -60,12 +58,12 @@
   .stop:not(.end)::after { top: 30px; bottom: 0; }
   .leg::after { top: 0; bottom: 0; }
   .stop .name { font-family: "Wulkan", Georgia, serif; font-size: 25px; line-height: 1.15; font-weight: 400; }
-  .stop .what { margin-top: 4px; font-size: 15px; line-height: 1.4; color: rgba(255,255,255,0.78); }
+  .stop .what { margin-top: 4px; font-size: 15px; line-height: 1.4; color: #CBCED3; }
   .leg { position: relative; padding: 22px 0 22px 52px; display: flex; gap: 12px; align-items: flex-start; }
   .leg .ic { font-size: 22px; color: var(--gold); margin-top: 3px; }
   .leg .t { font-size: 16px; line-height: 1.4; }
   .leg .t b { font-weight: 650; color: #fff; }
-  .leg .t span { color: rgba(255,255,255,0.78); }
+  .leg .t span { color: #CBCED3; }
   .glance .warn { position: absolute; left: 28px; right: 28px; bottom: 44px; border: 1.5px solid var(--gold); border-radius: 8px; padding: 16px 18px; font-size: 15.5px; line-height: 1.45; }
   .glance .warn b { color: var(--gold); font-weight: 650; }
 
@@ -92,7 +90,7 @@
   .times { display: flex; gap: 12px; margin: 2px 0 18px; }
   .times div { flex: 1; background: var(--ink); color: #fff; border-radius: 8px; padding: 12px 14px 12px; }
   .times b { display: block; font-family: "Wulkan", Georgia, serif; font-weight: 300; font-size: 44px; line-height: 1; color: var(--gold); }
-  .times span { font-size: 13.5px; color: rgba(255,255,255,0.8); }
+  .times span { font-size: 13.5px; color: #D0D3D7; }
 
   /* 7 island */
   .facts { margin-top: 2px; }
@@ -105,7 +103,7 @@
   /* 8 checklist */
   .check h2 { position: absolute; top: 52px; left: 28px; right: 28px; color: #fff; font-size: 38px; }
   .todo { position: absolute; left: 28px; right: 28px; top: 120px; margin: 0; padding: 0; list-style: none; }
-  .todo li { display: grid; grid-template-columns: 30px 1fr; gap: 12px; padding: 10px 0; font-size: 15.5px; line-height: 1.42; border-top: 1px solid rgba(255,255,255,0.16); }
+  .todo li { display: grid; grid-template-columns: 30px 1fr; gap: 12px; padding: 10px 0; font-size: 15.5px; line-height: 1.42; border-top: 1px solid #394556; }
   .todo li:first-child { border-top: 0; }
   .todo .ic { font-size: 22px; color: var(--gold); margin-top: 1px; }
   .contact { position: absolute; left: 28px; right: 28px; bottom: 34px; }
@@ -115,7 +113,7 @@
   .lines a { text-decoration: none; }
   .lines div { display: flex; gap: 10px; align-items: center; padding: 3px 0; }
   .lines .ic { font-size: 17px; color: var(--gold); }
-  .contact .small { color: rgba(255,255,255,0.72); margin-top: 16px; }
+  .contact .small { color: #BDC1C7; margin-top: 16px; }
   .contact .small a { color: #fff; }
 </style>
 </head>
@@ -124,8 +122,6 @@
 <!-- 1. Cover -->
 <section class="page cover dark">
   <img class="bg" src="img/cover.jpg" alt="">
-  <div class="shade"></div>
-  <div class="topshade"></div>
   {{logo_light}}
   <div class="text">
     <h1>Getting to Koh Russey</h1>

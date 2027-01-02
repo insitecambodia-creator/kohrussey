@@ -59,7 +59,20 @@ function siteIcons() {
     } else {
       img = img.resize(w, h, { fit: "cover", position });
     }
-    await img.jpeg({ quality: 76, mozjpeg: true }).toFile(path.join(imgDir, name + ".jpg"));
+    if (name === "cover") {
+      // Navy shading under the title and behind the logo, drawn into the picture itself. (A see-through gradient
+      // laid over the photo makes the PDF use soft masks, and some phone PDF viewers tint those pink.)
+      const shade = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}">
+        <defs>
+          <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#132136" stop-opacity="0"/><stop offset="0.48" stop-color="#132136" stop-opacity="0.72"/><stop offset="1" stop-color="#132136" stop-opacity="0.94"/></linearGradient>
+          <linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#132136" stop-opacity="0.7"/><stop offset="1" stop-color="#132136" stop-opacity="0"/></linearGradient>
+        </defs>
+        <rect x="0" y="${h - 1120}" width="${w}" height="1120" fill="url(#b)"/>
+        <rect x="0" y="0" width="${w}" height="380" fill="url(#t)"/>
+      </svg>`;
+      img = sharp(await img.toBuffer()).composite([{ input: Buffer.from(shade) }]);
+    }
+    await img.jpeg({ quality: 80, mozjpeg: true }).toFile(path.join(imgDir, name + ".jpg"));
   }
 
   // White words, gold bars: the logo for the dark cover.
