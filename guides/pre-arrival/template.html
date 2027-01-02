@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Getting to Koh Russey Resort: your pre-arrival guide</title>
+<meta name="author" content="Koh Russey Resort">
+<meta name="description" content="How to reach Koh Russey Resort: the right airport, the road to Ream Lounge, the speedboat, and what to know on the island.">
+<style>
+  @font-face { font-family: "Wulkan"; font-weight: 300; src: url("../../src/assets/fonts/wulkan-display-light.woff2") format("woff2"); }
+  @font-face { font-family: "Wulkan"; font-weight: 400; src: url("../../src/assets/fonts/wulkan-display-regular.woff2") format("woff2"); }
+  @font-face { font-family: "Hanken"; font-weight: 100 900; src: url("../../node_modules/@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2") format("woff2"); }
+
+  /* One page is one phone screen: 400 x 800 px (1:2). */
+  @page { size: 400px 800px; margin: 0; }
+  :root { --ink: #132136; --gold: #D3984C; --copper: #8C5E22; --salt: #F6F3EE; --hair: #E4DCCD; --muted: #6E665B; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--salt); }
+  body { font-family: "Hanken", "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16.5px; line-height: 1.5; color: var(--ink); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .page { position: relative; width: 400px; height: 800px; overflow: hidden; break-after: page; page-break-after: always; background: var(--salt); }
+  .page:last-child { break-after: auto; page-break-after: auto; }
+  .dark { background: var(--ink); color: #fff; }
+  h1, h2 { font-family: "Wulkan", Georgia, "Times New Roman", serif; font-weight: 300; margin: 0; letter-spacing: 0; }
+  h2 { font-size: 34px; line-height: 1.1; text-wrap: balance; }
+  p { margin: 0; }
+  .pad { padding-left: 28px; padding-right: 28px; }
+  .ic { width: 1em; height: 1em; flex: none; display: inline-block; vertical-align: -0.125em; }
+  .photo { display: block; width: 100%; object-fit: cover; }
+  .hair { border-top: 1px solid var(--hair); }
+
+  /* The route marker: a gold disc with the step number, sitting on the bottom edge of the picture above it. */
+  .marker { position: absolute; left: 28px; width: 60px; height: 60px; border-radius: 50%; background: var(--gold); color: var(--ink); font-family: "Wulkan", Georgia, serif; font-size: 32px; line-height: 60px; text-align: center; border: 5px solid var(--salt); box-sizing: content-box; margin: -5px 0 0 -5px; }
+  .dark .marker { border-color: var(--ink); }
+  .title-block { position: absolute; left: 28px; right: 28px; }
+
+  .lead-in { font-weight: 650; }
+  .note { border-left: 3px solid var(--gold); padding: 2px 0 2px 14px; }
+  .small { font-size: 13.5px; line-height: 1.45; color: var(--muted); }
+  .chip { display: inline-flex; align-items: center; gap: 8px; border: 1.5px solid var(--ink); border-radius: 999px; padding: 9px 16px 9px 14px; font-weight: 600; font-size: 15px; text-decoration: none; background: #fff; }
+  .chip .ic { font-size: 18px; color: var(--copper); }
+
+  /* 1 cover */
+  .cover img.bg { position: absolute; inset: 0; width: 400px; height: 800px; object-fit: cover; }
+  .cover .shade { position: absolute; left: 0; right: 0; bottom: 0; height: 560px; background: linear-gradient(to bottom, rgba(19,33,54,0) 0%, rgba(19,33,54,0.72) 48%, rgba(19,33,54,0.94) 100%); }
+  .cover .topshade { position: absolute; left: 0; right: 0; top: 0; height: 190px; background: linear-gradient(to bottom, rgba(19,33,54,0.7) 0%, rgba(19,33,54,0) 100%); }
+  .cover .logo { position: absolute; left: 28px; top: 34px; height: 58px; width: auto; }
+  .cover .text { position: absolute; left: 28px; right: 28px; bottom: 54px; color: #fff; }
+  .cover h1 { font-size: 60px; line-height: 1.02; }
+  .cover .sub { margin-top: 18px; font-size: 20px; line-height: 1.35; color: #fff; }
+  .cover .rule { width: 48px; height: 3px; background: var(--gold); margin: 26px 0 16px; }
+  .cover .meta { font-size: 14px; color: rgba(255,255,255,0.82); line-height: 1.5; }
+
+  /* 2 at a glance */
+  .glance h2 { position: absolute; top: 56px; left: 28px; right: 28px; color: #fff; font-size: 38px; }
+  .route { position: absolute; left: 28px; right: 28px; top: 176px; }
+  .stop { position: relative; padding-left: 52px; }
+  .stop::before { content: ""; position: absolute; left: 3px; top: 4px; width: 24px; height: 24px; border-radius: 50%; background: var(--ink); border: 3px solid var(--gold); }
+  .stop.end::before { background: var(--gold); }
+  .stop:not(.end)::after, .leg::after { content: ""; position: absolute; left: 14px; width: 2px; background: var(--gold); }
+  .stop:not(.end)::after { top: 30px; bottom: 0; }
+  .leg::after { top: 0; bottom: 0; }
+  .stop .name { font-family: "Wulkan", Georgia, serif; font-size: 25px; line-height: 1.15; font-weight: 400; }
+  .stop .what { margin-top: 4px; font-size: 15px; line-height: 1.4; color: rgba(255,255,255,0.78); }
+  .leg { position: relative; padding: 22px 0 22px 52px; display: flex; gap: 12px; align-items: flex-start; }
+  .leg .ic { font-size: 22px; color: var(--gold); margin-top: 3px; }
+  .leg .t { font-size: 16px; line-height: 1.4; }
+  .leg .t b { font-weight: 650; color: #fff; }
+  .leg .t span { color: rgba(255,255,255,0.78); }
+  .glance .warn { position: absolute; left: 28px; right: 28px; bottom: 44px; border: 1.5px solid var(--gold); border-radius: 8px; padding: 16px 18px; font-size: 15.5px; line-height: 1.45; }
+  .glance .warn b { color: var(--gold); font-weight: 650; }
+
+  /* step pages */
+  .hero { position: absolute; left: 0; top: 0; width: 400px; }
+  .body { position: absolute; left: 28px; right: 28px; }
+  .body h2 { margin-bottom: 16px; }
+  .body p + p { margin-top: 12px; }
+  .body .note { margin-top: 18px; }
+
+  /* 4 road */
+  .bigfact { position: absolute; left: 0; top: 0; width: 400px; height: 196px; background: var(--ink); color: #fff; padding: 44px 28px 0; }
+  .bigfact .n { font-family: "Wulkan", Georgia, serif; font-weight: 300; font-size: 72px; line-height: 1; color: var(--gold); }
+  .bigfact .u { margin-top: 8px; font-size: 17px; line-height: 1.35; max-width: 320px; }
+  .sample { margin-top: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; }
+  .sample div { background: #fff; border: 1px solid var(--hair); border-radius: 8px; padding: 8px 12px 9px; font-size: 13.5px; line-height: 1.3; }
+  .sample b { display: block; font-family: "Wulkan", Georgia, serif; font-weight: 400; font-size: 20px; line-height: 1.3; color: var(--ink); }
+
+  /* 5 lounge */
+  .grid3 { position: absolute; left: 0; top: 0; width: 400px; height: 300px; }
+  .grid3 img { position: absolute; object-fit: cover; }
+
+  /* 6 boat */
+  .times { display: flex; gap: 12px; margin: 2px 0 18px; }
+  .times div { flex: 1; background: var(--ink); color: #fff; border-radius: 8px; padding: 12px 14px 12px; }
+  .times b { display: block; font-family: "Wulkan", Georgia, serif; font-weight: 300; font-size: 44px; line-height: 1; color: var(--gold); }
+  .times span { font-size: 13.5px; color: rgba(255,255,255,0.8); }
+
+  /* 7 island */
+  .facts { margin-top: 2px; }
+  .fact { display: grid; grid-template-columns: 26px 1fr; gap: 10px; padding: 11px 0; border-top: 1px solid var(--hair); }
+  .fact:first-child { border-top: 0; padding-top: 0; }
+  .fact .ic { font-size: 20px; color: var(--copper); margin-top: 3px; }
+  .fact p { font-size: 15.5px; line-height: 1.45; }
+  .fact b { font-weight: 650; }
+
+  /* 8 checklist */
+  .check h2 { position: absolute; top: 52px; left: 28px; right: 28px; color: #fff; font-size: 38px; }
+  .todo { position: absolute; left: 28px; right: 28px; top: 120px; margin: 0; padding: 0; list-style: none; }
+  .todo li { display: grid; grid-template-columns: 30px 1fr; gap: 12px; padding: 10px 0; font-size: 15.5px; line-height: 1.42; border-top: 1px solid rgba(255,255,255,0.16); }
+  .todo li:first-child { border-top: 0; }
+  .todo .ic { font-size: 22px; color: var(--gold); margin-top: 1px; }
+  .contact { position: absolute; left: 28px; right: 28px; bottom: 34px; }
+  .wa { display: flex; align-items: center; justify-content: center; gap: 10px; background: var(--gold); color: var(--ink); text-decoration: none; font-weight: 700; font-size: 17px; border-radius: 8px; padding: 15px 18px; }
+  .wa .ic { font-size: 22px; }
+  .lines { margin-top: 16px; font-size: 15px; line-height: 1.5; }
+  .lines a { text-decoration: none; }
+  .lines div { display: flex; gap: 10px; align-items: center; padding: 3px 0; }
+  .lines .ic { font-size: 17px; color: var(--gold); }
+  .contact .small { color: rgba(255,255,255,0.72); margin-top: 16px; }
+  .contact .small a { color: #fff; }
+</style>
+</head>
+<body>
+
+<!-- 1. Cover -->
+<section class="page cover dark">
+  <img class="bg" src="img/cover.jpg" alt="">
+  <div class="shade"></div>
+  <div class="topshade"></div>
+  {{logo_light}}
+  <div class="text">
+    <h1>Getting to Koh Russey</h1>
+    <p class="sub">Your pre-arrival guide</p>
+    <div class="rule"></div>
+    <p class="meta">Koh Russey Resort, Bamboo Island, Cambodia<br>January 2027 edition</p>
+  </div>
+</section>
+
+<!-- 2. At a glance -->
+<section class="page glance dark">
+  <h2>Your journey at a glance</h2>
+  <div class="route">
+    <div class="stop">
+      <div class="name">Phnom Penh or Sihanoukville</div>
+      <div class="what">Fly into Techo International Airport (KTI) or Sihanoukville International Airport (KOS)</div>
+    </div>
+    <div class="leg">
+      {{icon:car}}
+      <div class="t"><b>By road to Ream Lounge</b><br><span>4 to 4½ hours from KTI. About 30 minutes from KOS.</span></div>
+    </div>
+    <div class="stop">
+      <div class="name">Ream Lounge</div>
+      <div class="what">Our pier on the mainland</div>
+    </div>
+    <div class="leg">
+      {{icon:ship}}
+      <div class="t"><b>By speedboat</b><br><span>Shared boats leave at 13:30 and 14:30, or at a time you choose.</span></div>
+    </div>
+    <div class="stop end">
+      <div class="name">Koh Russey Resort</div>
+      <div class="what">Bamboo Island</div>
+    </div>
+  </div>
+  <div class="warn"><b>No public ferries.</b> There are no public ferries or shuttles to the island. The boats are run by the resort.</div>
+</section>
+
+<!-- 3. Step 1: land -->
+<section class="page">
+  <img class="hero photo" style="height:280px" src="img/airport.jpg" alt="The terminal of Techo International Airport, with its sweeping golden roof of curved canopies">
+  <div class="marker" style="top:250px">1</div>
+  <div class="body" style="top:330px">
+    <h2>Land at the right airport</h2>
+    <p>Since 9 September 2025, international flights to Phnom Penh land at <b class="lead-in">Techo International Airport</b>, about 20 to 30 kilometres south of the city centre.</p>
+    <p class="note">Check your ticket: the airport code should read <b class="lead-in">KTI</b>. The old airport (PNH) no longer handles international passenger flights, but older guides and some booking sites still show it.</p>
+    <p style="margin-top:18px">Flying to Sihanoukville instead? <b class="lead-in">Sihanoukville International Airport (KOS)</b> is about a <span style="white-space:nowrap">30-minute</span> drive away.</p>
+  </div>
+</section>
+
+<!-- 4. Step 2: the road -->
+<section class="page">
+  <div class="bigfact">
+    <div class="n">4 to 4½</div>
+    <div class="u">hours by road from KTI to Ream Lounge</div>
+  </div>
+  <div class="marker" style="top:166px">2</div>
+  <div class="body" style="top:246px">
+    <h2>Book your car</h2>
+    <p>The road follows the Phnom Penh–Sihanoukville Expressway, a toll road. <b class="lead-in">We do not arrange road transport</b>, so please book a private car or minivan in advance, rather than at the arrivals hall.</p>
+    <p>Give your driver one destination: <b class="lead-in">Ream Lounge</b>. Ask whether the toll is included, and allow time after landing for passport control and bags.</p>
+    <p style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+      <a class="chip" href="https://maps.app.goo.gl/wNosMV39eBvTNDfy7">{{icon:map-pin}}Map</a>
+      <a class="chip" href="https://share.google/9x4OxtvzrLf1Cs4Ru">{{icon:map-pin}}Ream Lounge on Google</a>
+    </p>
+    <div class="sample">
+      <div><b>07:00</b>Land</div>
+      <div><b>08:00</b>Set off by car</div>
+      <div><b>12:00 to 12:30</b>Reach Ream Lounge</div>
+      <div><b>13:30</b>Shared speedboat</div>
+    </div>
+    <p class="small" style="margin-top:10px">A sample morning only. Every journey is different.</p>
+  </div>
+</section>
+
+<!-- 5. Step 3: Ream Lounge -->
+<section class="page">
+  <div class="grid3">
+    <img src="img/lounge-pier.jpg" style="left:0;top:0;width:400px;height:170px" alt="Ream Lounge seen from the pier">
+    <img src="img/lounge-drinks.jpg" style="left:0;top:174px;width:198px;height:126px" alt="Refreshments and a towel on a tray at Ream Lounge">
+    <img src="img/lounge-inside.jpg" style="left:202px;top:174px;width:198px;height:126px" alt="The air-conditioned lounge, with seating and large windows">
+  </div>
+  <div class="marker" style="top:270px">3</div>
+  <div class="body" style="top:352px">
+    <h2>Your journey begins at Ream Lounge</h2>
+    <p>Ream Lounge is our pier on the mainland. Our receptionist greets you with refreshments and hot or cold towels while our crew handles your luggage.</p>
+    <p>The air-conditioned lounge has comfortable seating, tables and restrooms.</p>
+    <p class="note">Reaching Ream before the first boat? Wait in the lounge. It can keep your luggage <b class="lead-in">until the next boat only</b>, so it is not a place to leave bags for the day.</p>
+  </div>
+</section>
+
+<!-- 6. Step 4: the speedboat -->
+<section class="page">
+  <img class="hero photo" style="height:250px" src="img/boat.jpg" alt="The path and jetty at Ream Lounge, with a boat moored beyond">
+  <div class="marker" style="top:220px">4</div>
+  <div class="body" style="top:300px">
+    <h2>Then a speedboat to the island</h2>
+    <div class="times">
+      <div><b>13:30</b><span>Shared speedboat</span></div>
+      <div><b>14:30</b><span>Shared speedboat</span></div>
+    </div>
+    <p>Want a different time? Guests with a booking can ask for a transfer at their preferred time, outside the regular schedule, for an additional <b class="lead-in">$80 per person, per way</b>.</p>
+    <p class="note">The island is private. There are no public ferries or shuttles, and the boats are run directly by the resort.</p>
+    <p style="margin-top:16px">Prefer to fly in? Private helicopter transfers are also possible, with <a href="https://helistarcambodia.com/"><b class="lead-in">Helistar</b></a>.</p>
+  </div>
+</section>
+
+<!-- 7. On the island -->
+<section class="page">
+  <img class="hero photo" style="height:150px" src="img/island.jpg" alt="The resort entrance: a tall bamboo-screened pavilion above green garden grasses">
+  <div class="body" style="top:180px">
+    <h2>On the island</h2>
+    <div class="facts">
+      <div class="fact">{{icon:wifi}}<p><b>Wi-Fi is complimentary.</b></p></div>
+      <div class="fact">{{icon:shopping-bag}}<p><b>No shop or minimart.</b> Reception has a few items and souvenirs, but no food such as noodles or snacks. For safety, outside food is not allowed.</p></div>
+      <div class="fact">{{icon:utensils}}<p><b>Two restaurants:</b> Horizon and the Beach Shack. Villa guests can have breakfast in their own pool, at an extra charge, if they order the day before.</p></div>
+      <div class="fact">{{icon:waves}}<p><b>Many activities are free.</b> Anything without a motor, electricity or an instructor costs nothing. Snorkeling gear is provided.</p></div>
+      <div class="fact">{{icon:shirt}}<p><b>Laundry</b> comes back the next day, in about 24 hours. Find the bag and form in your room or villa.</p></div>
+      <div class="fact">{{icon:camera}}<p><b>Drones are welcome,</b> but please keep them away from villas with guests and from the neighbouring Jati Resort.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Checklist and contact -->
+<section class="page check dark">
+  <h2>Your checklist</h2>
+  <ul class="todo">
+    <li>{{icon:circle-check}}<span>Book a private car or minivan to Ream Lounge.</span></li>
+    <li>{{icon:circle-check}}<span>Give your driver the destination: Ream Lounge.</span></li>
+    <li>{{icon:circle-check}}<span>Ask whether the expressway toll is included.</span></li>
+    <li>{{icon:circle-check}}<span>Choose your boat: 13:30, 14:30, or a time of your own.</span></li>
+    <li>{{icon:circle-check}}<span>Send us your flight number and arrival time once you have booked. We will help you choose the best boat.</span></li>
+    <li>{{icon:circle-check}}<span>Arriving before check-in? Ask about early check-in. It depends on availability.</span></li>
+  </ul>
+  <div class="contact">
+    <a class="wa" href="{{whatsapp}}">{{icon:message-circle}}Message us on WhatsApp</a>
+    <div class="lines">
+      <div>{{icon:phone}}<a href="tel:+85581222921">+855 81 222 921</a></div>
+      <div>{{icon:mail}}<a href="mailto:reservations@kohrusseyresort.com">reservations@kohrusseyresort.com</a></div>
+      <div>{{icon:send}}<a href="https://t.me/Kohrusseyresortteam">t.me/Kohrusseyresortteam</a></div>
+    </div>
+    <p class="small">Boat times and prices are correct as of January 2027. For the latest, see <a href="https://www.kohrusseyresort.com/getting-here/">kohrusseyresort.com/getting-here</a>.</p>
+  </div>
+</section>
+
+</body>
+</html>
